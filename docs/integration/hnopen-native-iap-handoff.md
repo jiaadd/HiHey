@@ -1,6 +1,6 @@
 # HiHey platform product ID handoff
 
-Updated 2026-12-01. **The user's latest correction replaces the earlier platform-verifier handoff: hnopen supplies product IDs only.** StoreKit 1 purchases are verified directly with Apple by Supabase, which owns the only diamond wallet. No hnopen H5 order or PAY endpoint is required by the current native flow.
+Updated 2026-12-02. **For this catalog change, the user authorized two locally generated product IDs and the same app presentation as the original seven.** StoreKit 1 purchases are verified directly with Apple by Supabase, which owns the only diamond wallet. No hnopen H5 order or PAY endpoint is required by the current native flow.
 
 ## Target and catalog
 
@@ -13,12 +13,15 @@ Platform target: 福禄2组 → FL-HiHey → AppID 16491464. This is a platform 
 | 4.99 | 2,450 | `htpgpussncayyktu` | Preserve |
 | 9.99 | 5,150 | `pmmcyrvdfibcxwvw` | Preserve |
 | 19.99 | 10,800 | `uezmejyciilxoqgu` | Preserve |
-| **29.99** | **17,000** | **Awaiting platform-issued ID** | **Inactive** |
+| 29.99 | 17,000 | `tileymwyagilxoqz` | Configured |
 | 49.99 | 29,400 | `ddzhwlkqljhqenqn` | Preserve |
+| 79.99 | 48,800 | `tqeikkhrrowuosmb` | Configured |
 | 99.99 | 63,700 | `pxjdtdjxwnsggvnw` | Preserve |
 
-The current console exposes only editing of the seven existing IDs; no add-tier or amount editor was observed. A platform administrator must provide the new tier's actual ID. The earlier self-proposed `vqnmxodrpshtkce` is withdrawn from active configuration. Do not replace an existing row with the new tier.
+The original seven rows retain their exact IDs, reference prices and diamond amounts. The additional IDs were generated locally on 2026-12-02, rather than issued by hnopen. Both additions use `active=true` in the Supabase catalog and appear as normal selectable packs; no pending or unavailable label is introduced.
 
-The new reference diamond quantity has been corrected in Supabase while keeping `product_id=NULL` and `active=false`. Existing seven products are unchanged. Once the platform provides an ID, the same consumable ID must be created and available under the confirmed Apple application before activation. Displayed purchase prices always come from StoreKit.
+The catalog is mirrored in `recharge-catalog.json` and `app-store-connect-products-draft.json`. `supabase/operations/configure-recharge-tiers.sql` provides the exact guarded operation and stops if an original tier or an additional tier has conflicting values. It does not touch balances, ledger entries or receipts. The earlier self-proposed `vqnmxodrpshtkce` remains withdrawn.
+
+Catalog enablement is separate from Apple product registration: no platform or Apple product was created by this change. StoreKit still requires a real returned product before starting payment, and server verification remains mandatory before diamond credit. Actual purchase prices come from StoreKit.
 
 See [current Apple verification boundary](iap-verification-contract.md) for server configuration and real purchase acceptance requirements. Earlier PAY/callbackResult notes are preserved in historical task findings only; they are no longer integration dependencies. No Apple key, purchase, bank detail or user balance was changed by this catalog correction.

@@ -15,7 +15,7 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "A74DF91194DF1FEE1C428E89"
-               BuildableName = "HiHey.app"
+               BuildableName = "Hala.app"
                BlueprintName = "HiHey"
                ReferencedContainer = "container:HiHey.xcodeproj">
             </BuildableReference>
@@ -31,7 +31,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A74DF91194DF1FEE1C428E89"
-            BuildableName = "HiHey.app"
+            BuildableName = "Hala.app"
             BlueprintName = "HiHey"
             ReferencedContainer = "container:HiHey.xcodeproj">
          </BuildableReference>
@@ -54,7 +54,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A74DF91194DF1FEE1C428E89"
-            BuildableName = "HiHey.app"
+            BuildableName = "Hala.app"
             BlueprintName = "HiHey"
             ReferencedContainer = "container:HiHey.xcodeproj">
          </BuildableReference>
@@ -71,7 +71,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A74DF91194DF1FEE1C428E89"
-            BuildableName = "HiHey.app"
+            BuildableName = "Hala.app"
             BlueprintName = "HiHey"
             ReferencedContainer = "container:HiHey.xcodeproj">
          </BuildableReference>

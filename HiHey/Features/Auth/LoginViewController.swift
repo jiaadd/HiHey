@@ -50,7 +50,7 @@ final class LoginViewController: BaseViewController, ASAuthorizationControllerDe
         password.enablePasswordVisibility(label: "password")
         form.addArrangedSubview(AuthFormLayout.fieldGroup("Email address", field: email))
         form.addArrangedSubview(AuthFormLayout.fieldGroup("Password", field: password))
-        passwordHint = AuthFormLayout.label("New to HiHey? Create an account to get started.", style: .footnote)
+        passwordHint = AuthFormLayout.label("New to Hala? Create an account to get started.", style: .footnote)
         passwordHint.textColor = Theme.muted
         form.addArrangedSubview(passwordHint)
         submit = AuthFormLayout.primaryButton("Continue") { [weak self] in self?.authenticate() }
@@ -289,7 +289,7 @@ final class RegistrationViewController: BaseViewController, UITextFieldDelegate 
         title = "Create account"
         let stack = AuthFormLayout.makeScroll(in: view)
         let heading = AuthFormLayout.label("Find your flow.", style: .largeTitle, weight: .bold)
-        let introduction = AuthFormLayout.label("Create your HiHey account, then add a little about yourself.", style: .body)
+        let introduction = AuthFormLayout.label("Create your Hala account, then add a little about yourself.", style: .body)
         stack.addArrangedSubview(AuthFormLayout.brandHeader(heading: heading, introduction: introduction))
         let form = AuthFormLayout.card(in: stack)
         configure(email, placeholder: "you@example.com", type: .emailAddress, identifier: "auth.registrationEmail")
@@ -571,7 +571,9 @@ private final class AuthTextField: UITextField {
         smartQuotesType = .no
         smartDashesType = .no
         let button = UIButton(type: .system)
-        button.frame = CGRect(x: 0, y: 0, width: 48, height: 48)
+        button.frame = CGRect(x: 0, y: 0, width: 44, height: 44)
+        button.setPreferredSymbolConfiguration(UIImage.SymbolConfiguration(pointSize: 16, weight: .regular, scale: .small), forImageIn: .normal)
+        button.imageView?.contentMode = .center
         button.tintColor = Theme.muted
         button.accessibilityIdentifier = "\(accessibilityIdentifier ?? "auth.password").visibility"
         button.addTarget(self, action: #selector(togglePassword), for: .touchUpInside)

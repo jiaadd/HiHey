@@ -8,7 +8,7 @@ Set the three public values in `config.js`, then serve this directory on an HTTP
 
 The independent `public-video-site/` directory contains the exact public deployment source, its own Git repository and `.openai/hosting.json`. It does not include the operator console, application repository or credentials. Run its `sync-assets.mjs` from this parent source tree before a later Sites source synchronization. The Sites project ID must be reused, never recreated.
 
-- URL: [HiHey shared videos](https://hihey-yoga-video-share.sassyring6.chatgpt.site/share/)
+- URL: [Hala shared videos](https://hihey-yoga-video-share.sassyring6.chatgpt.site/share/)
 - Project: `appgprj_6b0e246ea23c8191bb0bdc0901664dc3`; public audience.
 - Source: `f4cf263749be81d6696468e3964265b8c3099241`; saved version 1; deployment `appgdep_6b0e250239508191b9c7de0571bbd69a` reported succeeded.
 - The database `share_base_url` and exact Edge CORS origin are configured. Actual API CORS and share revocation have passed using the two acceptance accounts.

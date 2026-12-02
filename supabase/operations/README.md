@@ -1,4 +1,10 @@
-# HiHey worker schedules
+# HiHey operations
+
+## Recharge catalog
+
+`configure-recharge-tiers.sql` configures USD29.99/17000 (`tileymwyagilxoqz`) and USD79.99/48800 (`tqeikkhrrowuosmb`) in HiHey / `izhhhoaxcbgzvtrdzbhw`. The user authorized generating these two IDs on 2026-12-02. It verifies the exact original seven tiers and rejects conflicting additions before upserting only these two rows. Both use `active=true`, matching normal catalog presentation. The operation is repeatable and does not change user balances, ledger entries or purchase receipts. It does not create Apple or hnopen products or bypass StoreKit/Apple verification. Source-of-truth preparation is in `../../docs/integration/recharge-catalog.json`.
+
+## Worker schedules
 
 `schedule-workers.sql` is a manual deployment script for project `izhhhoaxcbgzvtrdzbhw`. It creates or updates these jobs in one transaction:
 

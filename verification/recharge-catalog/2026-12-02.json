@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-02",
+  "project_id": "izhhhoaxcbgzvtrdzbhw",
+  "before": [
+    {
+      "id": "tier_099",
+      "product_id": "olmadivjathvlxvk",
+      "diamonds": 400,
+      "usd": "0.99",
+      "active": true
+    },
+    {
+      "id": "tier_199",
+      "product_id": "haafuknpqfhzwgfx",
+      "diamonds": 800,
+      "usd": "1.99",
+      "active": true
+    },
+    {
+      "id": "tier_499",
+      "product_id": "htpgpussncayyktu",
+      "diamonds": 2450,
+      "usd": "4.99",
+      "active": true
+    },
+    {
+      "id": "tier_999",
+      "product_id": "pmmcyrvdfibcxwvw",
+      "diamonds": 5150,
+      "usd": "9.99",
+      "active": true
+    },
+    {
+      "id": "tier_1999",
+      "product_id": "uezmejyciilxoqgu",
+      "diamonds": 10800,
+      "usd": "19.99",
+      "active": true
+    },
+    {
+      "id": "tier_2999",
+      "product_id": null,
+      "diamonds": 17000,
+      "usd": "29.99",
+      "active": false
+    },
+    {
+      "id": "tier_4999",
+      "product_id": "ddzhwlkqljhqenqn",
+      "diamonds": 29400,
+      "usd": "49.99",
+      "active": true
+    },
+    {
+      "id": "tier_9999",
+      "product_id": "pxjdtdjxwnsggvnw",
+      "diamonds": 63700,
+      "usd": "99.99",
+      "active": true
+    }
+  ],
+  "after": [
+    {
+      "id": "tier_099",
+      "product_id": "olmadivjathvlxvk",
+      "diamonds": 400,
+      "usd": "0.99",
+      "active": true
+    },
+    {
+      "id": "tier_199",
+      "product_id": "haafuknpqfhzwgfx",
+      "diamonds": 800,
+      "usd": "1.99",
+      "active": true
+    },
+    {
+      "id": "tier_499",
+      "product_id": "htpgpussncayyktu",
+      "diamonds": 2450,
+      "usd": "4.99",
+      "active": true
+    },
+    {
+      "id": "tier_999",
+      "product_id": "pmmcyrvdfibcxwvw",
+      "diamonds": 5150,
+      "usd": "9.99",
+      "active": true
+    },
+    {
+      "id": "tier_1999",
+      "product_id": "uezmejyciilxoqgu",
+      "diamonds": 10800,
+      "usd": "19.99",
+      "active": true
+    },
+    {
+      "id": "tier_2999",
+      "product_id": "tileymwyagilxoqz",
+      "diamonds": 17000,
+      "usd": "29.99",
+      "active": true
+    },
+    {
+      "id": "tier_4999",
+      "product_id": "ddzhwlkqljhqenqn",
+      "diamonds": 29400,
+      "usd": "49.99",
+      "active": true
+    },
+    {
+      "id": "tier_7999",
+      "product_id": "tqeikkhrrowuosmb",
+      "diamonds": 48800,
+      "usd": "79.99",
+      "active": true
+    },
+    {
+      "id": "tier_9999",
+      "product_id": "pxjdtdjxwnsggvnw",
+      "diamonds": 63700,
+      "usd": "99.99",
+      "active": true
+    }
+  ],
+  "original_seven_unchanged": true,
+  "active_count": 9,
+  "wallet_products": [
+    {
+      "id": "tier_099",
+      "usd": 0.99,
+      "diamonds": 400,
+      "product_id": "olmadivjathvlxvk"
+    },
+    {
+      "id": "tier_199",
+      "usd": 1.99,
+      "diamonds": 800,
+      "product_id": "haafuknpqfhzwgfx"
+    },
+    {
+      "id": "tier_499",
+      "usd": 4.99,
+      "diamonds": 2450,
+      "product_id": "htpgpussncayyktu"
+    },
+    {
+      "id": "tier_999",
+      "usd": 9.99,
+      "diamonds": 5150,
+      "product_id": "pmmcyrvdfibcxwvw"
+    },
+    {
+      "id": "tier_1999",
+      "usd": 19.99,
+      "diamonds": 10800,
+      "product_id": "uezmejyciilxoqgu"
+    },
+    {
+      "id": "tier_2999",
+      "usd": 29.99,
+      "diamonds": 17000,
+      "product_id": "tileymwyagilxoqz"
+    },
+    {
+      "id": "tier_4999",
+      "usd": 49.99,
+      "diamonds": 29400,
+      "product_id": "ddzhwlkqljhqenqn"
+    },
+    {
+      "id": "tier_7999",
+      "usd": 79.99,
+      "diamonds": 48800,
+      "product_id": "tqeikkhrrowuosmb"
+    },
+    {
+      "id": "tier_9999",
+      "usd": 99.99,
+      "diamonds": 63700,
+      "product_id": "pxjdtdjxwnsggvnw"
+    }
+  ],
+  "checks": {
+    "nine_active_rows": true,
+    "unique_ids": true,
+    "original_seven_unchanged": true,
+    "wallet_products_exact_match": true,
+    "local_catalog_and_apple_preparation_match": true
+  },
+  "scope": "Catalog configuration only; no native build, payment acceptance, platform or Apple product creation."
+}

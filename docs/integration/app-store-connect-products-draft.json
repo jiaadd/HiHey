@@ -6,13 +6,13 @@
   "current_local_bundle_id": "com.hihey.yogacommunity",
   "notes": [
     "Confirm the owning Apple app before creating products; existing product IDs cannot be edited.",
-    "Requested USD prices retain the original seven tiers; verify exact Apple price points.",
+    "Requested USD prices preserve the original seven tiers and add USD 29.99 / 17000 diamonds and USD 79.99 / 48800 diamonds; verify exact Apple price points.",
     "Availability, review screenshot, agreements and review status require the authenticated Apple app.",
-    "No shared test product or new tier included."
+    "Nine catalog products are included; the two additional IDs were generated locally at the user's request on 2026-12-02. No shared test product is included."
   ],
   "products": [
     {
-      "reference_name": "HiHey 400 Diamonds",
+      "reference_name": "Hala 400 Diamonds",
       "product_id": "olmadivjathvlxvk",
       "type": "CONSUMABLE",
       "base_storefront": "USA",
@@ -21,11 +21,11 @@
       "localization": {
         "locale": "en-US",
         "display_name": "400 Diamonds",
-        "description": "Add 400 diamonds to your HiHey wallet."
+        "description": "Add 400 diamonds to your Hala wallet."
       }
     },
     {
-      "reference_name": "HiHey 800 Diamonds",
+      "reference_name": "Hala 800 Diamonds",
       "product_id": "haafuknpqfhzwgfx",
       "type": "CONSUMABLE",
       "base_storefront": "USA",
@@ -34,11 +34,11 @@
       "localization": {
         "locale": "en-US",
         "display_name": "800 Diamonds",
-        "description": "Add 800 diamonds to your HiHey wallet."
+        "description": "Add 800 diamonds to your Hala wallet."
       }
     },
     {
-      "reference_name": "HiHey 2,450 Diamonds",
+      "reference_name": "Hala 2,450 Diamonds",
       "product_id": "htpgpussncayyktu",
       "type": "CONSUMABLE",
       "base_storefront": "USA",
@@ -47,11 +47,11 @@
       "localization": {
         "locale": "en-US",
         "display_name": "2,450 Diamonds",
-        "description": "Add 2,450 diamonds to your HiHey wallet."
+        "description": "Add 2,450 diamonds to your Hala wallet."
       }
     },
     {
-      "reference_name": "HiHey 5,150 Diamonds",
+      "reference_name": "Hala 5,150 Diamonds",
       "product_id": "pmmcyrvdfibcxwvw",
       "type": "CONSUMABLE",
       "base_storefront": "USA",
@@ -60,11 +60,11 @@
       "localization": {
         "locale": "en-US",
         "display_name": "5,150 Diamonds",
-        "description": "Add 5,150 diamonds to your HiHey wallet."
+        "description": "Add 5,150 diamonds to your Hala wallet."
       }
     },
     {
-      "reference_name": "HiHey 10,800 Diamonds",
+      "reference_name": "Hala 10,800 Diamonds",
       "product_id": "uezmejyciilxoqgu",
       "type": "CONSUMABLE",
       "base_storefront": "USA",
@@ -73,11 +73,24 @@
       "localization": {
         "locale": "en-US",
         "display_name": "10,800 Diamonds",
-        "description": "Add 10,800 diamonds to your HiHey wallet."
+        "description": "Add 10,800 diamonds to your Hala wallet."
       }
     },
     {
-      "reference_name": "HiHey 29,400 Diamonds",
+      "reference_name": "Hala 17,000 Diamonds",
+      "product_id": "tileymwyagilxoqz",
+      "type": "CONSUMABLE",
+      "base_storefront": "USA",
+      "requested_price_usd": "29.99",
+      "diamonds": 17000,
+      "localization": {
+        "locale": "en-US",
+        "display_name": "17,000 Diamonds",
+        "description": "Add 17,000 diamonds to your Hala wallet."
+      }
+    },
+    {
+      "reference_name": "Hala 29,400 Diamonds",
       "product_id": "ddzhwlkqljhqenqn",
       "type": "CONSUMABLE",
       "base_storefront": "USA",
@@ -86,11 +99,24 @@
       "localization": {
         "locale": "en-US",
         "display_name": "29,400 Diamonds",
-        "description": "Add 29,400 diamonds to your HiHey wallet."
+        "description": "Add 29,400 diamonds to your Hala wallet."
       }
     },
     {
-      "reference_name": "HiHey 63,700 Diamonds",
+      "reference_name": "Hala 48,800 Diamonds",
+      "product_id": "tqeikkhrrowuosmb",
+      "type": "CONSUMABLE",
+      "base_storefront": "USA",
+      "requested_price_usd": "79.99",
+      "diamonds": 48800,
+      "localization": {
+        "locale": "en-US",
+        "display_name": "48,800 Diamonds",
+        "description": "Add 48,800 diamonds to your Hala wallet."
+      }
+    },
+    {
+      "reference_name": "Hala 63,700 Diamonds",
       "product_id": "pxjdtdjxwnsggvnw",
       "type": "CONSUMABLE",
       "base_storefront": "USA",
@@ -99,7 +125,7 @@
       "localization": {
         "locale": "en-US",
         "display_name": "63,700 Diamonds",
-        "description": "Add 63,700 diamonds to your HiHey wallet."
+        "description": "Add 63,700 diamonds to your Hala wallet."
       }
     }
   ]

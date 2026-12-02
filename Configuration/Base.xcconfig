@@ -1,4 +1,4 @@
-PRODUCT_NAME = HiHey
+PRODUCT_NAME = Hala
 // Provisional identifier. Set the registered identifier and team in Local.xcconfig.
 PRODUCT_BUNDLE_IDENTIFIER = com.hihey.yogacommunity
 SWIFT_VERSION = 5.0

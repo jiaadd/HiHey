@@ -3,6 +3,7 @@ import UIKit
 @main
 final class AppDelegate: UIResponder, UIApplicationDelegate {
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
+        LocalDataPolicy.apply()
         URLCache.shared = URLCache(memoryCapacity: 0, diskCapacity: 0, diskPath: nil)
         PurchaseCoordinator.shared.start()
         return true
@@ -32,6 +33,7 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         if let url = userActivity.webpageURL { AppCoordinator.shared.open(url) }
     }
     func sceneDidBecomeActive(_ scene: UIScene) {
+        LocalDataPolicy.apply()
         Task {
             await SessionStore.shared.restore()
             NotificationCenter.default.post(name: .messagesChanged, object: nil)

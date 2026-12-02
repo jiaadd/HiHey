@@ -1,0 +1,161 @@
+workflows:
+  hala-ios-app-store:
+    name: Hala iOS App Store
+    max_build_duration: 120
+    instance_type: mac_mini_m2
+
+    integrations:
+      app_store_connect: Hala
+
+    environment:
+      # In Codemagic, add SUPABASE_PUBLISHABLE_KEY to this variable group.
+      # Use this project's publishable/anon key, never a service-role key.
+      groups:
+        - Hala
+
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.hihey.yogacommunity
+
+      vars:
+        BUNDLE_ID: "com.hihey.yogacommunity"
+        XCODE_PROJECT: "HiHey.xcodeproj"
+        XCODE_SCHEME: "HiHey"
+        APP_STORE_APPLE_ID: "6841816265"
+        SUPABASE_URL: "https://izhhhoaxcbgzvtrdzbhw.supabase.co"
+
+      xcode: latest
+
+    scripts:
+      - name: Verify project and prepare public app configuration
+        script: |
+          set -euo pipefail
+          cd "$CM_BUILD_DIR"
+          test -f "$XCODE_PROJECT/project.pbxproj"
+          test -f "$XCODE_PROJECT/xcshareddata/xcschemes/$XCODE_SCHEME.xcscheme"
+          python3 - <<'PY'
+          import base64
+          import json
+          import os
+          import re
+          from pathlib import Path
+
+          bundle = os.environ["BUNDLE_ID"]
+          base = Path("Configuration/Base.xcconfig").read_text()
+          match = re.search(r"^PRODUCT_BUNDLE_IDENTIFIER\s*=\s*(\S+)\s*$", base, re.M)
+          if not match or match.group(1) != bundle:
+              raise SystemExit("BUNDLE_ID must match Configuration/Base.xcconfig.")
+          key = os.environ.get("SUPABASE_PUBLISHABLE_KEY", "").strip()
+          if not key or not re.fullmatch(r"[A-Za-z0-9._-]+", key):
+              raise SystemExit("Set SUPABASE_PUBLISHABLE_KEY in the Codemagic Hala variable group.")
+          if not key.startswith("sb_publishable_"):
+              try:
+                  payload = key.split(".")[1]
+                  claims = json.loads(base64.urlsafe_b64decode(payload + "=" * (-len(payload) % 4)))
+              except (IndexError, ValueError):
+                  raise SystemExit("Use a Supabase publishable key or legacy anon key.")
+              if claims.get("role") != "anon" or claims.get("ref") != "izhhhoaxcbgzvtrdzbhw":
+                  raise SystemExit("Use the Hala public anon key; server keys must not be bundled.")
+          # Escape // so xcconfig does not treat the URL as a comment.
+          url = os.environ["SUPABASE_URL"].replace("://", ":/$()/")
+          Path("Configuration/Local.xcconfig").write_text(
+              "// Generated on CI; public client configuration only.\n"
+              f"PRODUCT_BUNDLE_IDENTIFIER = {bundle}\n"
+              f"SUPABASE_URL = {url}\n"
+              f"SUPABASE_PUBLISHABLE_KEY = {key}\n"
+          )
+          print("Hala project and public configuration validated.")
+          PY
+
+      - name: Set next App Store build number
+        script: |
+          set -euo pipefail
+          cd "$CM_BUILD_DIR"
+
+          LATEST_BUILD_NUMBER="$(
+            app-store-connect get-latest-testflight-build-number \
+              --platform=IOS --all-versions "$APP_STORE_APPLE_ID"
+          )"
+          export LATEST_BUILD_NUMBER
+          python3 - <<'PY'
+          import os
+          import re
+          from pathlib import Path
+
+          latest = os.environ["LATEST_BUILD_NUMBER"].strip()
+          if latest and (not latest.isascii() or not latest.isdecimal()):
+              raise SystemExit("Apple returned a non-integer build number; refusing to reuse a version.")
+          base = Path("Configuration/Base.xcconfig").read_text()
+          local = re.search(r"^CURRENT_PROJECT_VERSION\s*=\s*([0-9]+)\s*$", base, re.M)
+          if not local:
+              raise SystemExit("CURRENT_PROJECT_VERSION is missing from Base.xcconfig.")
+          build = os.environ.get("BUILD_NUMBER", "1")
+          if not build.isascii() or not build.isdecimal():
+              raise SystemExit("Codemagic BUILD_NUMBER must be an integer.")
+          number = max(int(latest or "0"), int(local.group(1)), int(build)) + 1
+          # Base.xcconfig includes this file last; override the actual build setting.
+          with Path("Configuration/Local.xcconfig").open("a") as config:
+              config.write(f"CURRENT_PROJECT_VERSION = {number}\n")
+          print(f"Using App Store build number: {number}")
+          PY
+
+      - name: Set up App Store signing
+        script: |
+          set -euo pipefail
+          cd "$CM_BUILD_DIR"
+          xcode-project use-profiles
+
+      - name: Build signed IPA
+        script: |
+          set -euo pipefail
+          cd "$CM_BUILD_DIR"
+          xcode-project build-ipa \
+            --project "$CM_BUILD_DIR/$XCODE_PROJECT" \
+            --scheme "$XCODE_SCHEME"
+
+      - name: Verify exported app before upload
+        script: |
+          set -euo pipefail
+          cd "$CM_BUILD_DIR"
+          python3 - <<'PY'
+          import os
+          import plistlib
+          import re
+          import zipfile
+          from pathlib import Path
+
+          packages = list(Path("build/ios/ipa").glob("*.ipa"))
+          if len(packages) != 1:
+              raise SystemExit("Expected exactly one signed Hala IPA.")
+          with zipfile.ZipFile(packages[0]) as archive:
+              info = plistlib.loads(archive.read("Payload/Hala.app/Info.plist"))
+          expected_version = re.search(
+              r"^CURRENT_PROJECT_VERSION\s*=\s*([0-9]+)\s*$",
+              Path("Configuration/Local.xcconfig").read_text(), re.M
+          ).group(1)
+          expected = {
+              "CFBundleIdentifier": os.environ["BUNDLE_ID"],
+              "CFBundleDisplayName": "Hala",
+              "CFBundleName": "Hala",
+              "CFBundleVersion": expected_version,
+              "SupabaseURL": os.environ["SUPABASE_URL"],
+              "SupabasePublishableKey": os.environ["SUPABASE_PUBLISHABLE_KEY"].strip(),
+          }
+          for name, value in expected.items():
+              if info.get(name) != value:
+                  raise SystemExit(f"Exported app configuration mismatch: {name}")
+          print(f"Hala IPA validated; build {expected_version} is ready for upload.")
+          PY
+
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+      - $HOME/Library/Developer/Xcode/DerivedData/**/Build/**/*.dSYM
+
+    publishing:
+      app_store_connect:
+        # Upload the signed IPA with the Hala integration after a successful build.
+        auth: integration
+        # These flags control review submission, not the binary upload itself.
+        submit_to_testflight: false
+        submit_to_app_store: false

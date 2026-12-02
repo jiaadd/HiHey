@@ -52,7 +52,7 @@ final class PrivacyPolicyViewController: UIViewController {
                 guard let http = response as? HTTPURLResponse, http.statusCode == 200,
                       http.value(forHTTPHeaderField: "Content-Type")?.lowercased().hasPrefix("text/plain") == true,
                       data.count <= 131_072, let text = String(data: data, encoding: .utf8),
-                      text.hasPrefix("HIHEY PRIVACY POLICY") else { throw URLError(.badServerResponse) }
+                      (text.hasPrefix("HALA PRIVACY POLICY") || text.hasPrefix("HIHEY PRIVACY POLICY")) else { throw URLError(.badServerResponse) }
                 self?.textView.text = text
             } catch {
                 guard !Task.isCancelled else { return }

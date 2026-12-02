@@ -210,7 +210,7 @@ private final class HomeHeroView: UIView {
         searchButton.configuration?.background.backgroundColor = .white; searchButton.configuration?.cornerStyle = .capsule; searchButton.clipsToBounds = true
         searchButton.widthAnchor.constraint(equalToConstant: 44).isActive = true
         searchButton.heightAnchor.constraint(equalToConstant: 44).isActive = true
-        let title = CommunityUI.displayTitle("Yoga Community", size: 35)
+        let title = CommunityUI.displayTitle("Hala", size: 35)
         title.font = UIFont(name: "Merienda-Bold", size: 36)
         title.textColor = .white; title.textAlignment = .center; title.layer.shadowOpacity = 0
         let subtitle = CommunityUI.label("Practice, share, and grow together", size: 16, color: .white)

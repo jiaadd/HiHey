@@ -288,7 +288,7 @@ final class PurchaseCoordinator: NSObject, SKPaymentTransactionObserver, SKProdu
         guard let lookup = lookups.removeValue(forKey: ObjectIdentifier(request)) else { return }
         lookup.timeout.cancel()
         #if DEBUG
-        NSLog("HiHey StoreKit catalog: bundle=%@ valid=%@ invalid=%@", Bundle.main.bundleIdentifier ?? "", response.products.map(\.productIdentifier).sorted().joined(separator: ","), response.invalidProductIdentifiers.sorted().joined(separator: ","))
+        NSLog("Hala StoreKit catalog: bundle=%@ valid=%@ invalid=%@", Bundle.main.bundleIdentifier ?? "", response.products.map(\.productIdentifier).sorted().joined(separator: ","), response.invalidProductIdentifiers.sorted().joined(separator: ","))
         #endif
         lookup.completion.resume(returning: response.products)
     }
@@ -301,7 +301,7 @@ final class PurchaseCoordinator: NSObject, SKPaymentTransactionObserver, SKProdu
             lookup.timeout.cancel()
             #if DEBUG
             let failure = error as NSError
-            NSLog("HiHey StoreKit catalog failed: domain=%@ code=%ld", failure.domain, failure.code)
+            NSLog("Hala StoreKit catalog failed: domain=%@ code=%ld", failure.domain, failure.code)
             #endif
             lookup.completion.resume(throwing: APIError(code: "products_unavailable", message: "The App Store packages could not be loaded. Please try again."))
         }

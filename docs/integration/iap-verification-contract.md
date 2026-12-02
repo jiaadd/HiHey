@@ -1,6 +1,6 @@
 # HiHey Apple purchase verification
 
-Updated 2026-12-01 after the user's correction: **hnopen supplies product IDs only**. It does not log in app users, verify purchases, create native payment orders or maintain a wallet. Older hnopen PAY/H5 handoff notes are historical and no longer block this implementation. Supabase Auth and the existing Supabase wallet remain authoritative. Apple / one-click sign-in is still deferred.
+Updated 2026-12-02: **hnopen supplied the original seven product IDs; the user authorized locally generating two additional IDs for this catalog change**. It does not log in app users, verify purchases, create native payment orders or maintain a wallet. Older hnopen PAY/H5 handoff notes are historical and no longer block this implementation. Supabase Auth and the existing Supabase wallet remain authoritative. Apple / one-click sign-in is still deferred.
 
 ## Purchase flow
 
@@ -29,7 +29,7 @@ Current configured Bundle `com.hihey.yogacommunity` is a development value, not 
 
 ## Catalog
 
-Original seven platform IDs, reference USD prices and diamond amounts remain unchanged. The new reference is **USD29.99 / 17,000 diamonds**, inactive with no product ID. The prior self-proposed `vqnmxodrpshtkce` was not registered and must not be used: the user requires a platform-issued ID. Each real ID must also exist as a consumable in the correct App Store Connect app. A platform row alone cannot prove Apple availability. See [catalog](recharge-catalog.json).
+Original seven platform IDs, reference USD prices and diamond amounts remain unchanged. Two additional products are enabled in the Supabase catalog with the same app presentation: **USD29.99 / 17,000 diamonds** (`tileymwyagilxoqz`, internal `tier_2999`) and **USD79.99 / 48,800 diamonds** (`tqeikkhrrowuosmb`, internal `tier_7999`). The user authorized generating these IDs locally on 2026-12-02, superseding the earlier platform-only sourcing requirement for these additions. The prior self-proposed `vqnmxodrpshtkce` remains withdrawn. This catalog change does not register products in Apple; StoreKit still requires a returned product before purchase and real Apple verification before credit. See [catalog](recharge-catalog.json) and [the guarded catalog operation](../../supabase/operations/configure-recharge-tiers.sql).
 
 ## Verification limits
 

@@ -5,7 +5,7 @@
   "api_origin": "https://yhxyhihei.yhxyhihey.top",
   "website": "https://yhxyhihey.top",
   "currency": "USD",
-  "note": "Current user correction: hnopen supplies product IDs only. Native StoreKit 1 purchases are verified directly with Apple by Supabase; Supabase owns the sole wallet. The original seven IDs/prices/diamond amounts remain unchanged. These platform IDs do not establish Apple product availability or the formal Bundle ID. USD 29.99 / 17000 diamonds is an inactive reference without a platform-issued product ID. The earlier self-proposed vqnmxodrpshtkce has not been registered and must not be used for purchases. Actual displayed prices come from StoreKit.",
+  "note": "Native StoreKit 1 purchases are verified directly with Apple by Supabase; Supabase owns the sole wallet. The original seven IDs/prices/diamond amounts remain unchanged. On 2026-12-02 the user authorized locally generated product IDs for USD 29.99 / 17000 diamonds and USD 79.99 / 48800 diamonds; both are enabled in the app catalog with the same presentation as existing tiers. Catalog configuration does not establish Apple product registration or availability. Actual purchase prices come from StoreKit.",
   "items": [
     {
       "reference_price_usd": "0.99",
@@ -41,17 +41,23 @@
       "id": "tier_2999",
       "reference_price_usd": "29.99",
       "diamonds": 17000,
-      "product_id": null,
-      "enabled": false,
-      "platform_created": false,
-      "apple_created": false,
-      "state": "awaiting_platform_issued_product_id_and_apple_product_creation"
+      "product_id": "tileymwyagilxoqz",
+      "enabled": true,
+      "state": "configured"
     },
     {
       "reference_price_usd": "49.99",
       "diamonds": 29400,
       "product_id": "ddzhwlkqljhqenqn",
       "state": "existing"
+    },
+    {
+      "id": "tier_7999",
+      "reference_price_usd": "79.99",
+      "diamonds": 48800,
+      "product_id": "tqeikkhrrowuosmb",
+      "enabled": true,
+      "state": "configured"
     },
     {
       "reference_price_usd": "99.99",

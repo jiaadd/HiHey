@@ -7,6 +7,9 @@ root = File.expand_path('..', __dir__)
 project_path = File.join(root, 'HiHey.xcodeproj')
 project = File.exist?(project_path) ? Xcodeproj::Project.open(project_path) : Xcodeproj::Project.new(project_path)
 target = project.targets.find { |item| item.name == 'HiHey' } || project.new_target(:application, 'HiHey', :ios, '16.0')
+# Retain technical project/target paths while using the current app product name.
+target.product_name = 'Hala'
+target.product_reference.path = 'Hala.app'
 source_group = project.main_group.find_subpath('HiHey', true)
 source_group.set_source_tree('<group>')
 source_group.path = 'HiHey'
@@ -43,6 +46,7 @@ target.build_configurations.each do |config|
   config.build_settings['CLANG_ENABLE_MODULES'] = 'YES'
   config.build_settings['ENABLE_USER_SCRIPT_SANDBOXING'] = 'YES'
 end
+project.build_configurations.each { |config| config.build_settings['PRODUCT_NAME'] = 'Hala' }
 project.root_object.attributes['LastSwiftUpdateCheck'] = '2600'
 project.root_object.attributes['TargetAttributes'] = {target.uuid => {'CreatedOnToolsVersion' => '26.0', 'SystemCapabilities' => {'com.apple.SignInWithApple' => {'enabled' => 1}}}}
 project.save
