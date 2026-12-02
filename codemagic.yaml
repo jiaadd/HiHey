@@ -5,7 +5,7 @@ workflows:
     instance_type: mac_mini_m2
 
     integrations:
-      app_store_connect: Hala
+      app_store_connect: hihey
 
     environment:
       # In Codemagic, add SUPABASE_PUBLISHABLE_KEY to this variable group.
