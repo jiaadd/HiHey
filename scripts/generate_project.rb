@@ -48,7 +48,7 @@ target.build_configurations.each do |config|
 end
 project.build_configurations.each { |config| config.build_settings['PRODUCT_NAME'] = 'Hala' }
 project.root_object.attributes['LastSwiftUpdateCheck'] = '2600'
-project.root_object.attributes['TargetAttributes'] = {target.uuid => {'CreatedOnToolsVersion' => '26.0', 'SystemCapabilities' => {'com.apple.SignInWithApple' => {'enabled' => 1}}}}
+project.root_object.attributes['TargetAttributes'] = {target.uuid => {'CreatedOnToolsVersion' => '26.0'}}
 project.save
 scheme = Xcodeproj::XCScheme.new
 scheme.add_build_target(target)

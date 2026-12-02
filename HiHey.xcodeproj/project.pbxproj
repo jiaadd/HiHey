@@ -47,9 +47,9 @@
 		0B5B0CD3A82F6293B55B755C /* SettingsViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SettingsViewController.swift; path = Features/Community/SettingsViewController.swift; sourceTree = "<group>"; };
 		0CB2181811412740F38B6BDC /* LaunchScreen.storyboard */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = Resources/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		0F2326AB3D8C48EFBBD6CFA4 /* AppConfiguration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppConfiguration.swift; path = Core/AppConfiguration.swift; sourceTree = "<group>"; };
-		10B41618942D35DA498AFCA1 /* OFL-Lobster.txt */ = {isa = PBXFileReference; includeInIndex = 1; name = "OFL-Lobster.txt"; path = "Resources/Fonts/OFL-Lobster.txt"; sourceTree = "<group>"; };
+		10B41618942D35DA498AFCA1 /* OFL-Lobster.txt */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = "OFL-Lobster.txt"; path = "Resources/Fonts/OFL-Lobster.txt"; sourceTree = "<group>"; };
 		11A5383126756515A93957B1 /* Theme.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Theme.swift; path = Core/Theme.swift; sourceTree = "<group>"; };
-		1B098976A3C170555E7624F4 /* Lobster-Regular.ttf */ = {isa = PBXFileReference; includeInIndex = 1; name = "Lobster-Regular.ttf"; path = "Resources/Fonts/Lobster-Regular.ttf"; sourceTree = "<group>"; };
+		1B098976A3C170555E7624F4 /* Lobster-Regular.ttf */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = "Lobster-Regular.ttf"; path = "Resources/Fonts/Lobster-Regular.ttf"; sourceTree = "<group>"; };
 		2F58D66DBD6CA92DDB8AAA2C /* HiHey.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; name = HiHey.entitlements; path = Resources/HiHey.entitlements; sourceTree = "<group>"; };
 		2FE0A936E287D42D4F0B4826 /* ChatViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ChatViewController.swift; path = Features/Chat/ChatViewController.swift; sourceTree = "<group>"; };
 		3039A1ACF1E9FE85C702D8EB /* MessagesViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MessagesViewController.swift; path = Features/Chat/MessagesViewController.swift; sourceTree = "<group>"; };
@@ -61,22 +61,22 @@
 		65CC8D67B91115DCBCCE44B2 /* PurchaseCoordinator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PurchaseCoordinator.swift; path = Features/Wallet/PurchaseCoordinator.swift; sourceTree = "<group>"; };
 		6D7EDB8229204D50DE96AFCE /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
 		79E4423788B156EF463D015D /* CallPreviewViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CallPreviewViewController.swift; path = Features/Preview/CallPreviewViewController.swift; sourceTree = "<group>"; };
-		7AE95B763BD7B19C53A2E2F1 /* OFL-Merienda.txt */ = {isa = PBXFileReference; includeInIndex = 1; name = "OFL-Merienda.txt"; path = "Resources/Fonts/OFL-Merienda.txt"; sourceTree = "<group>"; };
+		7AE95B763BD7B19C53A2E2F1 /* OFL-Merienda.txt */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = "OFL-Merienda.txt"; path = "Resources/Fonts/OFL-Merienda.txt"; sourceTree = "<group>"; };
 		7CFCFBB766EA323B2218C91E /* ProfileViewControllers.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ProfileViewControllers.swift; path = Features/Community/ProfileViewControllers.swift; sourceTree = "<group>"; };
-		87A76CECDC49CDD629D4C910 /* OFL-Lemon.txt */ = {isa = PBXFileReference; includeInIndex = 1; name = "OFL-Lemon.txt"; path = "Resources/Fonts/OFL-Lemon.txt"; sourceTree = "<group>"; };
-		87F8E245FCD2BD464AD3E00D /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = Resources/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		87A76CECDC49CDD629D4C910 /* OFL-Lemon.txt */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = "OFL-Lemon.txt"; path = "Resources/Fonts/OFL-Lemon.txt"; sourceTree = "<group>"; };
+		87F8E245FCD2BD464AD3E00D /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = Resources/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		9629CE8BD4024B02B41C089D /* PublishViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PublishViewController.swift; path = Features/Community/PublishViewController.swift; sourceTree = "<group>"; };
 		966B1BD435C48AB9DD870D4F /* AppCoordinator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppCoordinator.swift; path = App/AppCoordinator.swift; sourceTree = "<group>"; };
 		992915B403C46C618B9E037D /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Resources/Assets.xcassets; sourceTree = "<group>"; };
 		9F94D6B8587A40B9892B3C25 /* PracticeViewControllers.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PracticeViewControllers.swift; path = Features/Community/PracticeViewControllers.swift; sourceTree = "<group>"; };
 		A4CC6FEBC522FC98BED2E53A /* CommunityComponents.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CommunityComponents.swift; path = Features/Community/CommunityComponents.swift; sourceTree = "<group>"; };
-		A895B5F9CBAFAEC74443C2AB /* Lemon-Regular.ttf */ = {isa = PBXFileReference; includeInIndex = 1; name = "Lemon-Regular.ttf"; path = "Resources/Fonts/Lemon-Regular.ttf"; sourceTree = "<group>"; };
+		A895B5F9CBAFAEC74443C2AB /* Lemon-Regular.ttf */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = "Lemon-Regular.ttf"; path = "Resources/Fonts/Lemon-Regular.ttf"; sourceTree = "<group>"; };
 		A985E569B21F959BA9370996 /* PostDetailViewControllers.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PostDetailViewControllers.swift; path = Features/Community/PostDetailViewControllers.swift; sourceTree = "<group>"; };
 		BBF5526DE5E91A76B1656531 /* RealtimeMonitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RealtimeMonitor.swift; path = Core/RealtimeMonitor.swift; sourceTree = "<group>"; };
 		CDE50803B45945274CB41F22 /* FeedViewControllers.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FeedViewControllers.swift; path = Features/Community/FeedViewControllers.swift; sourceTree = "<group>"; };
 		CE7983D30CE999D4728675DC /* APIClient.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = APIClient.swift; path = Core/APIClient.swift; sourceTree = "<group>"; };
 		D527099DE8B6C2B0F8E6DB66 /* PrivacyPolicyViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PrivacyPolicyViewController.swift; path = Features/Community/PrivacyPolicyViewController.swift; sourceTree = "<group>"; };
-		DCD8F38FDE68E8191C59C941 /* Merienda-Bold.ttf */ = {isa = PBXFileReference; includeInIndex = 1; name = "Merienda-Bold.ttf"; path = "Resources/Fonts/Merienda-Bold.ttf"; sourceTree = "<group>"; };
+		DCD8F38FDE68E8191C59C941 /* Merienda-Bold.ttf */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = "Merienda-Bold.ttf"; path = "Resources/Fonts/Merienda-Bold.ttf"; sourceTree = "<group>"; };
 		DED44994BA94E1CFEC15A743 /* Hala.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Hala.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		EBBA8F3398631E56D08C93BD /* WalletViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WalletViewController.swift; path = Features/Wallet/WalletViewController.swift; sourceTree = "<group>"; };
 		FC4B043C8CEDC35AD89CE896 /* Base.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
@@ -140,7 +140,6 @@
 				D527099DE8B6C2B0F8E6DB66 /* PrivacyPolicyViewController.swift */,
 				50ABF78A469659E8D49C8E9A /* LocalDataPolicy.swift */,
 			);
-			name = HiHey;
 			path = HiHey;
 			sourceTree = "<group>";
 		};
@@ -175,7 +174,6 @@
 			children = (
 				FC4B043C8CEDC35AD89CE896 /* Base.xcconfig */,
 			);
-			name = Configuration;
 			path = Configuration;
 			sourceTree = "<group>";
 		};
@@ -210,11 +208,7 @@
 				TargetAttributes = {
 					A74DF91194DF1FEE1C428E89 = {
 						CreatedOnToolsVersion = 26.0;
-						SystemCapabilities = {
-							com.apple.SignInWithApple = {
-								enabled = 1;
-							};
-						};
+						ProvisioningStyle = Manual;
 					};
 				};
 			};
@@ -227,8 +221,6 @@
 				Base,
 			);
 			mainGroup = 74C882F0459517856C3D971E;
-			minimizedProjectReferenceProxies = 0;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = A601AF651F5E31786184BA85 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -299,13 +291,20 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Manual;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -358,8 +357,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = Hala;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
 				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
@@ -372,13 +370,20 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Manual;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
