@@ -1,0 +1,57 @@
+{
+  "project_id": "izhhhoaxcbgzvtrdzbhw",
+  "name": "HiHey",
+  "organization_id": "gkztmjygfsjnqvhrarrc",
+  "organization_name": "Thingtill Org",
+  "region": "ap-southeast-1",
+  "url": "https://izhhhoaxcbgzvtrdzbhw.supabase.co",
+  "created_date": "2026-11-30",
+  "migrations": [
+    {
+      "local_original": "20261130000100_community.sql",
+      "deployed_local": "20261130075209_community.sql"
+    },
+    {
+      "local_original": "20261130000200_workers_admin.sql",
+      "deployed_local": "20261130075212_workers_admin.sql"
+    },
+    {
+      "local_original": "20261130000300_gift_projection.sql",
+      "deployed_local": "20261130075256_gift_projection.sql"
+    },
+    {
+      "local_original": "20261130000400_gift_recovery.sql",
+      "deployed_local": "20261130075310_gift_recovery.sql"
+    },
+    {
+      "local_original": "20261130000500_supabase_auth_economy.sql",
+      "deployed_local": "20261130075313_supabase_auth_economy.sql"
+    },
+    {
+      "local_original": "20261130000600_private_realtime_authorization.sql",
+      "deployed_local": "20261130075401_private_realtime_authorization.sql"
+    },
+    {
+      "deployed_local": "20261130094434_enable_worker_extensions.sql",
+      "purpose": "pg_cron and pg_net; separate operations SQL provisions Vault and schedules only operations/cleanup"
+    },
+    {
+      "local_original": "20261130101336_conversation_remarks.sql",
+      "deployed_local": "20261130101718_conversation_remarks.sql",
+      "purpose": "Per-member private conversation remarks, deletion cleanup and stable avatar media identifiers"
+    }
+  ],
+  "functions": [
+    "app-api",
+    "delivery-worker",
+    "public-share",
+    "admin"
+  ],
+  "note": "Original gift_projection DDL committed before MCP migration-history timestamp collision. Reconciled its entry by asserting all created objects/RLS/grants; original source retained. Local filenames now match actual remote migration versions.",
+  "current_function_versions": {
+    "app-api": 4,
+    "delivery-worker": 1,
+    "public-share": 1,
+    "admin": 1
+  }
+}

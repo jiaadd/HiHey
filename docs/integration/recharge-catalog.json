@@ -1,0 +1,63 @@
+{
+  "platform": "FL-HiHey",
+  "platform_group": "福禄2组",
+  "app_id": "16491464",
+  "api_origin": "https://yhxyhihei.yhxyhihey.top",
+  "website": "https://yhxyhihey.top",
+  "currency": "USD",
+  "note": "Current user correction: hnopen supplies product IDs only. Native StoreKit 1 purchases are verified directly with Apple by Supabase; Supabase owns the sole wallet. The original seven IDs/prices/diamond amounts remain unchanged. These platform IDs do not establish Apple product availability or the formal Bundle ID. USD 29.99 / 17000 diamonds is an inactive reference without a platform-issued product ID. The earlier self-proposed vqnmxodrpshtkce has not been registered and must not be used for purchases. Actual displayed prices come from StoreKit.",
+  "items": [
+    {
+      "reference_price_usd": "0.99",
+      "diamonds": 400,
+      "product_id": "olmadivjathvlxvk",
+      "state": "existing"
+    },
+    {
+      "reference_price_usd": "1.99",
+      "diamonds": 800,
+      "product_id": "haafuknpqfhzwgfx",
+      "state": "existing"
+    },
+    {
+      "reference_price_usd": "4.99",
+      "diamonds": 2450,
+      "product_id": "htpgpussncayyktu",
+      "state": "existing"
+    },
+    {
+      "reference_price_usd": "9.99",
+      "diamonds": 5150,
+      "product_id": "pmmcyrvdfibcxwvw",
+      "state": "existing"
+    },
+    {
+      "reference_price_usd": "19.99",
+      "diamonds": 10800,
+      "product_id": "uezmejyciilxoqgu",
+      "state": "existing"
+    },
+    {
+      "id": "tier_2999",
+      "reference_price_usd": "29.99",
+      "diamonds": 17000,
+      "product_id": null,
+      "enabled": false,
+      "platform_created": false,
+      "apple_created": false,
+      "state": "awaiting_platform_issued_product_id_and_apple_product_creation"
+    },
+    {
+      "reference_price_usd": "49.99",
+      "diamonds": 29400,
+      "product_id": "ddzhwlkqljhqenqn",
+      "state": "existing"
+    },
+    {
+      "reference_price_usd": "99.99",
+      "diamonds": 63700,
+      "product_id": "pxjdtdjxwnsggvnw",
+      "state": "existing"
+    }
+  ]
+}

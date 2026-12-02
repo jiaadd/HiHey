@@ -1,0 +1,198 @@
+{
+  "recorded_at": "2026-12-01T09:23:20.972Z",
+  "profiles": [
+    {
+      "action": "profile.complete",
+      "id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "name": "Maya Parker",
+      "avatar": "b29cb19f-3123-42a1-ab77-1b026bb6c421",
+      "cover": "c01ed7cf-f47c-4226-a389-0db1fb9f7b21",
+      "photo_source": "https://www.pexels.com/photo/yoga-and-fitness-mat-on-a-light-floor-on-a-sunny-day-training-and-workout-in-home-16143600/",
+      "cover_source": "https://www.pexels.com/photo/mountains-near-the-ocean-13721957/"
+    },
+    {
+      "action": "profile.complete",
+      "id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "name": "Sophie Taylor",
+      "avatar": "e2a5ea1e-11be-481e-8626-be55ebe2e6ff",
+      "cover": "6e0c7f8b-e2c6-4388-b764-83e2ff4c4652",
+      "photo_source": "https://www.pexels.com/photo/rolled-yoga-mat-and-bottle-of-water-in-sunlight-4793328/",
+      "cover_source": "https://www.pexels.com/photo/landscape-photography-of-mountain-lake-3055497/"
+    },
+    {
+      "action": "profile.complete",
+      "id": "c77b0fe4-c66f-49f6-8de8-eda9da0038cf",
+      "name": "Ava Mitchell",
+      "avatar": "c9a1f816-5a62-4384-afdc-1df1b353961d",
+      "cover": "f8e1b7fe-4d8f-4933-801f-fa72504cad4b",
+      "photo_source": "https://www.pexels.com/photo/cup-of-coffee-near-green-leaf-7175569/",
+      "cover_source": "https://www.pexels.com/photo/yoga-and-fitness-mat-on-a-light-floor-on-a-sunny-day-training-and-workout-in-home-16143600/"
+    },
+    {
+      "action": "profile.complete",
+      "id": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+      "name": "Olivia Bennett",
+      "avatar": "0ebd5dd1-3192-4941-ae90-4ff106bf67ae",
+      "cover": "279dcbd3-5e32-4186-8c1e-11e0d878f595",
+      "photo_source": "https://www.pexels.com/photo/green-potted-plant-1777813/",
+      "cover_source": "https://www.pexels.com/photo/rolled-yoga-mat-and-bottle-of-water-in-sunlight-4793328/"
+    },
+    {
+      "action": "profile.complete",
+      "id": "4c66164b-ce46-40b3-aaca-19836cd93050",
+      "name": "Ethan Brooks",
+      "avatar": "82b07fcb-8c1a-4419-b59c-66214a18453a",
+      "cover": "c959760f-154d-41af-9a88-cb9abc353254",
+      "photo_source": "https://www.pexels.com/photo/mountains-near-the-ocean-13721957/",
+      "cover_source": "https://www.pexels.com/photo/cup-of-coffee-near-green-leaf-7175569/"
+    },
+    {
+      "action": "profile.complete",
+      "id": "a82179b9-ce88-4fc4-b369-3b7fc533b5af",
+      "name": "Amelia Reed",
+      "avatar": "5593f208-519c-4cf8-8ac3-dadebf6c4cef",
+      "cover": "c58642c0-9677-448a-a16f-bbfd64f2dd72",
+      "photo_source": "https://www.pexels.com/photo/landscape-photography-of-mountain-lake-3055497/",
+      "cover_source": "https://www.pexels.com/photo/green-potted-plant-1777813/"
+    },
+    {
+      "action": "profile.complete",
+      "id": "c5b50bfe-a022-4d20-b2ad-0f9813cf09c2",
+      "name": "Noah Collins",
+      "avatar": "89da5967-8619-4dc0-8bc6-4f4918a200b6",
+      "cover": "984d89d2-2d9e-48c8-ae48-8eb0b7ea2623",
+      "photo_source": "https://www.pexels.com/photo/yoga-and-fitness-mat-on-a-light-floor-on-a-sunny-day-training-and-workout-in-home-16143600/",
+      "cover_source": "https://www.pexels.com/photo/mountains-near-the-ocean-13721957/"
+    }
+  ],
+  "posts": [
+    {
+      "id": "6bf15ae0-10a6-4ab4-b931-de9916e7590b",
+      "author_key": "maya",
+      "kind": "post",
+      "source": "https://www.pexels.com/photo/yoga-and-fitness-mat-on-a-light-floor-on-a-sunny-day-training-and-workout-in-home-16143600/"
+    },
+    {
+      "id": "d8596653-aca9-4ca8-ae14-73553b295d84",
+      "author_key": "sophie",
+      "kind": "post",
+      "source": "https://www.pexels.com/photo/rolled-yoga-mat-and-bottle-of-water-in-sunlight-4793328/"
+    },
+    {
+      "id": "be9ccd46-e53e-4f76-8aa3-5cd2a8f15c57",
+      "author_key": "ava",
+      "kind": "post",
+      "source": "https://www.pexels.com/photo/cup-of-coffee-near-green-leaf-7175569/"
+    },
+    {
+      "id": "ed60d3a9-b59e-478b-ad96-02c0d7e86c6e",
+      "author_key": "olivia",
+      "kind": "post",
+      "source": "https://www.pexels.com/photo/green-potted-plant-1777813/"
+    },
+    {
+      "id": "45885805-cd9c-421b-86ae-5b536663809b",
+      "author_key": "ethan",
+      "kind": "post",
+      "source": "https://www.pexels.com/photo/mountains-near-the-ocean-13721957/"
+    },
+    {
+      "id": "37154958-2fa3-4c80-9b5b-124f99fc04d6",
+      "author_key": "amelia",
+      "kind": "post",
+      "source": "https://www.pexels.com/photo/landscape-photography-of-mountain-lake-3055497/"
+    },
+    {
+      "id": "568002a3-f611-4d12-8744-82b87dfc8f0c",
+      "author_key": "noah",
+      "kind": "post",
+      "source": "https://www.pexels.com/photo/yoga-and-fitness-mat-on-a-light-floor-on-a-sunny-day-training-and-workout-in-home-16143600/"
+    },
+    {
+      "id": "ef1ae1ed-71cd-41f5-8e57-5995042480ed",
+      "author_key": "olivia",
+      "kind": "video",
+      "source": "https://www.pexels.com/video/video-of-a-woman-doing-stretching-7531380/"
+    },
+    {
+      "id": "8f410f42-6f75-48cd-acaa-e756bc8a6a4f",
+      "author_key": "ethan",
+      "kind": "video",
+      "source": "https://www.pexels.com/video/woman-doing-yoga-while-stretching-her-legs-7590846/"
+    },
+    {
+      "id": "3efa84e0-dfac-4447-8219-441e84152d2b",
+      "author_key": "amelia",
+      "kind": "video",
+      "source": "https://www.pexels.com/video/waves-on-beach-13641847/"
+    },
+    {
+      "id": "ec32a5c5-fec1-409a-b770-f3766d52ee18",
+      "author_key": "lucas",
+      "kind": "post",
+      "source": "https://www.pexels.com/photo/rolled-yoga-mat-and-bottle-of-water-in-sunlight-4793328/"
+    }
+  ],
+  "checks": [
+    {
+      "action": "content.engagement",
+      "likes": 20,
+      "saves": 20,
+      "comments": 10,
+      "follows": 7
+    },
+    {
+      "action": "explicit.registration.route",
+      "unknown_requests_registration": true,
+      "existing_wrong_password_not_registered": true,
+      "privacy_public_url": "https://izhhhoaxcbgzvtrdzbhw.supabase.co/functions/v1/privacy"
+    },
+    {
+      "action": "course.published",
+      "id": "f9518b2c-35bb-4533-8369-7cd8bf684261",
+      "media_id": "965e9231-f3d2-4b5d-b3f1-74dd3432653e",
+      "thumbnail_media_id": "9458c88e-2877-4cc7-9ce4-00abe32efa2d",
+      "price_diamonds": 30,
+      "duration_seconds": 180
+    },
+    {
+      "action": "course.unlock.concurrent",
+      "course_id": "f9518b2c-35bb-4533-8369-7cd8bf684261",
+      "user_id": "c5b50bfe-a022-4d20-b2ad-0f9813cf09c2",
+      "parallel_requests": 3,
+      "before": 100,
+      "after": 70,
+      "charge": 30,
+      "retry_charge": 0,
+      "other_user_locked": true,
+      "guest_locked": true,
+      "playback_status": 206
+    },
+    {
+      "action": "legacy.profile.content",
+      "user_id": "80c8d83f-fe62-4645-8634-bfccd746206c",
+      "post_id": "ec32a5c5-fec1-409a-b770-f3766d52ee18",
+      "own_likes": 1,
+      "own_saves": 1,
+      "own_comments": 1,
+      "own_follows": 1,
+      "received_likes": 2,
+      "received_saves": 2,
+      "received_comments": 2
+    },
+    {
+      "action": "new.accounts.credentials",
+      "count": 4,
+      "normal_login": true,
+      "profile_complete": true,
+      "sessions_cleaned": true
+    },
+    {
+      "action": "privacy.contact.updated",
+      "http": 200,
+      "email": "hihey@yhxy.com",
+      "placeholder_removed": true,
+      "email_delivery_tested": false
+    }
+  ]
+}

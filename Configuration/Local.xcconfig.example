@@ -1,0 +1,6 @@
+// Only public app configuration goes here. Never add platform passwords/AES/service-role secrets.
+// xcconfig needs an escaped separator for URLs, for example https:/$()/project.supabase.co
+SUPABASE_URL =
+SUPABASE_PUBLISHABLE_KEY =
+DEVELOPMENT_TEAM =
+PRODUCT_BUNDLE_IDENTIFIER = com.hihey.yogacommunity

@@ -1,0 +1,340 @@
+{
+  "startedAt": "2026-12-02T01:36:19.430Z",
+  "snapshot": {
+    "counts": {
+      "likes": 26,
+      "saves": 26,
+      "ledger": 19,
+      "published_posts": 21,
+      "pending_comments": 0,
+      "published_comments": 23
+    },
+    "wallets": [
+      {
+        "balance": 50,
+        "user_id": "4c66164b-ce46-40b3-aaca-19836cd93050",
+        "created_at": "2026-12-01T08:54:46.8571+00:00"
+      },
+      {
+        "balance": 70,
+        "user_id": "80c8d83f-fe62-4645-8634-bfccd746206c",
+        "created_at": "2026-12-01T08:28:05.445496+00:00"
+      },
+      {
+        "balance": 50,
+        "user_id": "a82179b9-ce88-4fc4-b369-3b7fc533b5af",
+        "created_at": "2026-12-01T08:54:47.300536+00:00"
+      },
+      {
+        "balance": 70,
+        "user_id": "c5b50bfe-a022-4d20-b2ad-0f9813cf09c2",
+        "created_at": "2026-12-01T08:54:47.662567+00:00"
+      },
+      {
+        "balance": 100,
+        "user_id": "c77b0fe4-c66f-49f6-8de8-eda9da0038cf",
+        "created_at": "2026-12-01T08:36:36.866734+00:00"
+      },
+      {
+        "balance": 0,
+        "user_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+        "created_at": "2026-11-30T09:27:29.980036+00:00"
+      },
+      {
+        "balance": 30,
+        "user_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+        "created_at": "2026-11-30T09:23:43.057636+00:00"
+      },
+      {
+        "balance": 50,
+        "user_id": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+        "created_at": "2026-12-01T08:54:46.397409+00:00"
+      }
+    ]
+  },
+  "posts": [
+    {
+      "id": "568002a3-f611-4d12-8744-82b87dfc8f0c",
+      "author_id": "c5b50bfe-a022-4d20-b2ad-0f9813cf09c2",
+      "author": "Noah Collins",
+      "body": "Different people, different poses, the same patch of grass. Outdoor practice feels more welcoming when everyone can move at their own pace.",
+      "comments": [
+        {
+          "id": "d8f41082-a7af-422d-824a-74927b838232",
+          "author_id": "80c8d83f-fe62-4645-8634-bfccd746206c",
+          "body": "A patch of grass and a bit of company can change the mood of a practice. The palm trees are a lovely bonus."
+        },
+        {
+          "id": "66f68d31-a8be-4182-bbe2-036f3604a605",
+          "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+          "body": "I like how everyone is holding a different pose. An outdoor group does not have to move in perfect unison."
+        }
+      ]
+    },
+    {
+      "id": "ec32a5c5-fec1-409a-b770-f3766d52ee18",
+      "author_id": "80c8d83f-fe62-4645-8634-bfccd746206c",
+      "author": "Lucas Morgan",
+      "body": "The everyday part of feeling good: something fresh to cook, someone to share the kitchen with, and no rush to the next thing.",
+      "comments": [
+        {
+          "id": "1b445cc0-39be-4103-a940-2c1f044b8b79",
+          "author_id": "c77b0fe4-c66f-49f6-8de8-eda9da0038cf",
+          "body": "Those tomatoes and greens look like a lovely start to dinner. Sharing the kitchen makes the routine feel less like a chore."
+        },
+        {
+          "id": "053133ce-6e60-42e9-ac9b-b94e2fc8a57c",
+          "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+          "body": "Cooking together is a good reminder that wellbeing includes the ordinary parts of the day too."
+        }
+      ]
+    },
+    {
+      "id": "3efa84e0-dfac-4447-8219-441e84152d2b",
+      "author_id": "a82179b9-ce88-4fc4-b369-3b7fc533b5af",
+      "author": "Amelia Reed",
+      "body": "A few seconds of waves between busy moments. Let the next breath find its own comfortable pace.",
+      "comments": [
+        {
+          "id": "afd3955d-8d0a-42d9-abda-27de2f139f5e",
+          "author_id": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+          "body": "The rhythm of those waves is enough on its own. Nice to have a moment here without background music."
+        }
+      ]
+    },
+    {
+      "id": "8f410f42-6f75-48cd-acaa-e756bc8a6a4f",
+      "author_id": "4c66164b-ce46-40b3-aaca-19836cd93050",
+      "author": "Ethan Brooks",
+      "body": "A tiny pause for the shoulders between everyday tasks. Gentle movement at home does not need a big setup.",
+      "comments": [
+        {
+          "id": "54c97482-af7a-485f-bcea-98a0fe642a8f",
+          "author_id": "c77b0fe4-c66f-49f6-8de8-eda9da0038cf",
+          "body": "This little seated shoulder break would fit between tasks. The simple home setup makes it feel approachable."
+        }
+      ]
+    },
+    {
+      "id": "ef1ae1ed-71cd-41f5-8e57-5995042480ed",
+      "author_id": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+      "author": "Olivia Bennett",
+      "body": "Advanced balance inspiration by the water. This shoulder-stand sequence is not a beginner tutorial; build the foundations with a qualified teacher.",
+      "comments": [
+        {
+          "id": "211f91c3-e680-4080-934f-a5a13d6c5c23",
+          "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+          "body": "Interesting to see how much preparation comes before the balance. Definitely one to build towards with a teacher."
+        }
+      ]
+    },
+    {
+      "id": "37154958-2fa3-4c80-9b5b-124f99fc04d6",
+      "author_id": "a82179b9-ce88-4fc4-b369-3b7fc533b5af",
+      "author": "Amelia Reed",
+      "body": "Weekend mood: a few friends, colourful mats and time to catch up before moving. The dog gets the best resting spot.",
+      "comments": [
+        {
+          "id": "f23719b8-d147-46b7-b3be-2db4c384e997",
+          "author_id": "c5b50bfe-a022-4d20-b2ad-0f9813cf09c2",
+          "body": "Three mats, one very relaxed dog! Catching up before practice sounds like a great weekend plan."
+        }
+      ]
+    },
+    {
+      "id": "45885805-cd9c-421b-86ae-5b536663809b",
+      "author_id": "4c66164b-ce46-40b3-aaca-19836cd93050",
+      "author": "Ethan Brooks",
+      "body": "An idea for desk days: pause, uncurl, and make some room to move. Keep every stretch easy rather than chasing a bigger shape.",
+      "comments": [
+        {
+          "id": "b33011ae-d1b0-4fcf-a74f-cc88f65016d8",
+          "author_id": "a82179b9-ce88-4fc4-b369-3b7fc533b5af",
+          "body": "A gentle overhead stretch is such a useful reminder after sitting at a laptop. Keeping it comfortable is the key."
+        }
+      ]
+    },
+    {
+      "id": "ed60d3a9-b59e-478b-ad96-02c0d7e86c6e",
+      "author_id": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+      "author": "Olivia Bennett",
+      "body": "A little shade, fresh air and time away from the screen. This is the mood for a slower start to the day.",
+      "comments": [
+        {
+          "id": "4ecfaf98-0cc5-4d70-aaad-e0e899894448",
+          "author_id": "4c66164b-ce46-40b3-aaca-19836cd93050",
+          "body": "The shade under those trees looks so inviting. I would happily swap a screen break for a few minutes there."
+        }
+      ]
+    },
+    {
+      "id": "be9ccd46-e53e-4f76-8aa3-5cd2a8f15c57",
+      "author_id": "c77b0fe4-c66f-49f6-8de8-eda9da0038cf",
+      "author": "Ava Mitchell",
+      "body": "The quiet part of practice: a cup of tea, one line in a journal, and absolutely no hurry. The cat has the resting part figured out.",
+      "comments": [
+        {
+          "id": "a79d4caf-0726-46f3-bf7f-2ef674f4d6ac",
+          "author_id": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+          "body": "The sleepy cat beside the journal is my favourite detail. A single line after practice feels like a manageable habit."
+        }
+      ]
+    },
+    {
+      "id": "d8596653-aca9-4ca8-ae14-73553b295d84",
+      "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "author": "Sophie Taylor",
+      "body": "Stillness belongs in a practice too. A comfortable seat and a few easy breaths can be enough for today.",
+      "comments": [
+        {
+          "id": "dde13c55-b434-4256-85bb-cc7566df9f40",
+          "author_id": "c77b0fe4-c66f-49f6-8de8-eda9da0038cf",
+          "body": "Lovely to see a quieter seated practice here. It makes the studio feel welcoming at every age."
+        }
+      ]
+    },
+    {
+      "id": "6bf15ae0-10a6-4ab4-b931-de9916e7590b",
+      "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "author": "Maya Parker",
+      "body": "Practising together has its own rhythm. A little space between the mats, an unhurried pace, and room for everyone to begin.",
+      "comments": [
+        {
+          "id": "a9483399-20a2-49ec-aa49-06c84b853162",
+          "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+          "body": "The space between the mats is lovely. Everyone has room to settle into their own version of the pose."
+        }
+      ]
+    },
+    {
+      "id": "a8f28d62-f407-4b81-99bd-aea42be637ca",
+      "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "author": "Maya Parker",
+      "body": "Today I made time for a slower practice: a few gentle stretches, steady breathing, and a quiet moment before the day began. Small routines can make a real difference.",
+      "comments": [
+        {
+          "id": "f22ac70f-6a70-46c3-aba3-35f2c970e8c5",
+          "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+          "body": "The idea of starting before the day gets noisy really appeals to me. A short routine sounds easier to keep up."
+        }
+      ]
+    },
+    {
+      "id": "cf522fa2-544b-459d-8808-08bc3d464f60",
+      "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "author": "Maya Parker",
+      "body": "A short floor-stretch sequence to watch when the day feels busy. There is no need to rush from one position to the next.",
+      "comments": [
+        {
+          "id": "ca768935-c691-4e4d-809c-27ad9664de6c",
+          "author_id": "c5b50bfe-a022-4d20-b2ad-0f9813cf09c2",
+          "body": "The pauses between these floor stretches are easy to miss. Watching the slower transitions is a useful reminder."
+        }
+      ]
+    },
+    {
+      "id": "7794183c-cf6c-4203-ad26-7a6cdeaef9ef",
+      "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "author": "Maya Parker",
+      "body": "Movement inspiration for an unhurried day. Find a comfortable range and give yourself time between transitions.",
+      "comments": [
+        {
+          "id": "ae2e23f9-87d2-42d7-ab09-f5efb771b9a5",
+          "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+          "body": "I like that this starts slowly. Leaving a little space between movements makes the whole practice feel less rushed."
+        }
+      ]
+    },
+    {
+      "id": "52c92880-1b2a-4b7d-9464-297025350a9d",
+      "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "author": "Sophie Taylor",
+      "body": "A room full of different starting points. Steady feet, patient practice and no need to match the person beside you.",
+      "comments": [
+        {
+          "id": "1a5cd855-2659-438a-add4-a0d7988abdc5",
+          "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+          "body": "Everyone has a slightly different stance here. A group class can still leave space for an individual pace."
+        }
+      ]
+    },
+    {
+      "id": "b89cb16c-1b7f-4c6c-8f0a-cc030b59d9c1",
+      "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "author": "Sophie Taylor",
+      "body": "Practice can be a reason to connect. Invite a friend, keep the pace gentle and leave time for a conversation afterwards.",
+      "comments": [
+        {
+          "id": "4c1dc892-3bd0-4514-832a-54523a82dab7",
+          "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+          "body": "Practising with a friend would make it much easier to put the phone away for a while."
+        }
+      ]
+    },
+    {
+      "id": "06f28fea-7709-43a0-836c-7f979f0061fa",
+      "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "author": "Maya Parker",
+      "body": "Some days call for music; others call for silence. What do you enjoy in the background when you practise?",
+      "comments": [
+        {
+          "id": "8a82c616-52a6-47ff-a679-2254859c328b",
+          "author_id": "a82179b9-ce88-4fc4-b369-3b7fc533b5af",
+          "body": "Usually something instrumental at a low volume. On a quiet morning, the sounds from the window are enough."
+        }
+      ]
+    },
+    {
+      "id": "4324feb2-30b1-472f-9a43-e091cd4a89ef",
+      "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "author": "Sophie Taylor",
+      "body": "Rest is part of the practice. A few quiet moments on the mat can be a good place to finish.",
+      "comments": [
+        {
+          "id": "92b12e84-ca9b-431a-83f3-e3fbb366520e",
+          "author_id": "4c66164b-ce46-40b3-aaca-19836cd93050",
+          "body": "Leaving a little time at the end for rest is the part I often forget. This makes it feel just as valuable as movement."
+        }
+      ]
+    },
+    {
+      "id": "9ebcaaa9-dfc4-4368-a73c-1cad4fb99800",
+      "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "author": "Maya Parker",
+      "body": "Taking stillness outside for a change. Notice the light, the ground and the space around you before moving on.",
+      "comments": [
+        {
+          "id": "63d9ae26-6d6c-4cb0-8363-d0c208cc9905",
+          "author_id": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+          "body": "The outdoor light adds so much to this quiet moment. It is a lovely reminder to look up from the screen."
+        }
+      ]
+    },
+    {
+      "id": "563400c5-5244-4a89-9a7d-8fb61f79b330",
+      "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "author": "Sophie Taylor",
+      "body": "A blue mat, an easy seat and a slower start. What small routine fits into your morning?",
+      "comments": [
+        {
+          "id": "883f9c01-e144-46cb-9a28-c85c019fa58b",
+          "author_id": "c77b0fe4-c66f-49f6-8de8-eda9da0038cf",
+          "body": "Water first, then a few minutes sitting on the mat. A small morning routine feels easier to keep."
+        }
+      ]
+    },
+    {
+      "id": "ac5875ce-1461-4bea-8c11-c719137df332",
+      "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "author": "Maya Parker",
+      "body": "A clear corner of the room and a little time to pause. What helps you make space for practice at home?",
+      "comments": [
+        {
+          "id": "772ac66e-a911-417c-bd34-c0e08764c6ca",
+          "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+          "body": "A mat-sized corner is enough to begin. Keeping it uncluttered makes the whole room feel calmer."
+        }
+      ]
+    }
+  ]
+}

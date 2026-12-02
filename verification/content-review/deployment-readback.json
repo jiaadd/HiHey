@@ -1,0 +1,177 @@
+{
+  "functions": [
+    {
+      "slug": "app-api",
+      "version": 12,
+      "status": "ACTIVE",
+      "verify_jwt": false
+    },
+    {
+      "slug": "admin",
+      "version": 6,
+      "status": "ACTIVE",
+      "verify_jwt": false
+    },
+    {
+      "slug": "privacy",
+      "version": 4,
+      "status": "ACTIVE",
+      "verify_jwt": false
+    }
+  ],
+  "files": [
+    {
+      "name": "app-api/index.ts",
+      "sha256": "59abad4dc9999adee39f88d3018954c2990a2eda256b8b926fb0f34408da6d3c"
+    },
+    {
+      "name": "_shared/backend.ts",
+      "sha256": "4170e28f2ed6cee2e359155438651148a29935c54ad60116a01709a8c3128b5c"
+    },
+    {
+      "name": "_shared/media.ts",
+      "sha256": "7d52453ad12a76fbb40f317a24c4df3652b92b6d4ea30d5efa5cd6074c2feba5"
+    },
+    {
+      "name": "_shared/media-probe.ts",
+      "sha256": "4de0c809e37536905c154c261726da23d6fed83e23a5a97d8c731128d16bf0bf"
+    },
+    {
+      "name": "_shared/operations.ts",
+      "sha256": "cbe608efd0c05f5a1b9d6bed9442718c5c8ba68ad174c909106d14c1664352d8"
+    },
+    {
+      "name": "_shared/auth.ts",
+      "sha256": "561a2eb322a503f220dbef829bf61e78ba5872b5e44220bb5b1162863c43d456"
+    },
+    {
+      "name": "_shared/realtime.ts",
+      "sha256": "911c790b7287665bbb6afa86538bda23d64513eb9a3dffff1e0a272698f772f4"
+    },
+    {
+      "name": "_shared/iap.ts",
+      "sha256": "44d7cf83e65f0852f3331cbc13923fa21716626416f65bdbffa42c8bcf087f86"
+    },
+    {
+      "name": "_shared/apple-iap.ts",
+      "sha256": "d77065ca53e60eb746dd7853729bcb2cdd40567dce167441c259b2b8fcd9d427"
+    },
+    {
+      "name": "_shared/apple-root-certificates.ts",
+      "sha256": "471b17492021a21eeb7f77094fbaf73d274fdf8d2093c4f67cb56350c64501a0"
+    },
+    {
+      "name": "admin/index.ts",
+      "sha256": "1a1ac0de535ffff8bcd26970edac07588799f70251081f36e5e8e67f8f99cd22"
+    },
+    {
+      "name": "privacy/index.ts",
+      "sha256": "84197257ab923ff6f4b24b54b8b8e7aa97daf829cebdfd68a2e52ea5c8ea6e5b"
+    },
+    {
+      "name": "privacy/policy.ts",
+      "sha256": "a2051dcaaa1acdd3bd6a7c88714223c97df0d2fa47aea795858c09f64262d5db"
+    }
+  ],
+  "issues": {
+    "issues": [],
+    "checks": [
+      {
+        "type": "security",
+        "status": "complete"
+      },
+      {
+        "type": "performance",
+        "status": "complete"
+      },
+      {
+        "type": "health",
+        "status": "complete"
+      }
+    ]
+  },
+  "migrations": {
+    "migrations": [
+      {
+        "version": "20261130075209",
+        "name": "community"
+      },
+      {
+        "version": "20261130075212",
+        "name": "workers_admin"
+      },
+      {
+        "version": "20261130075256",
+        "name": "gift_projection"
+      },
+      {
+        "version": "20261130075310",
+        "name": "gift_recovery"
+      },
+      {
+        "version": "20261130075313",
+        "name": "supabase_auth_economy"
+      },
+      {
+        "version": "20261130075401",
+        "name": "private_realtime_authorization"
+      },
+      {
+        "version": "20261130094434",
+        "name": "enable_worker_extensions"
+      },
+      {
+        "version": "20261130101718",
+        "name": "conversation_remarks"
+      },
+      {
+        "version": "20261201014020",
+        "name": "friends_video_sharing_profile_covers"
+      },
+      {
+        "version": "20261201014238",
+        "name": "iap_wallet_readiness"
+      },
+      {
+        "version": "20261201015328",
+        "name": "prototype_gift_catalog"
+      },
+      {
+        "version": "20261201022942",
+        "name": "correct_mid_recharge_reference"
+      },
+      {
+        "version": "20261201030213",
+        "name": "backend_page_loops"
+      },
+      {
+        "version": "20261201042807",
+        "name": "profile_onboarding"
+      },
+      {
+        "version": "20261201064949",
+        "name": "liked_collections"
+      },
+      {
+        "version": "20261201082244",
+        "name": "private_practice"
+      },
+      {
+        "version": "20261201082253",
+        "name": "retire_push_and_gifts"
+      },
+      {
+        "version": "20261201090125",
+        "name": "paid_course_unlocks"
+      },
+      {
+        "version": "20261201090147",
+        "name": "explicit_registration_email_lookup"
+      },
+      {
+        "version": "20261201095208",
+        "name": "ugc_moderation_and_reports"
+      }
+    ]
+  }
+}

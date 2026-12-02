@@ -1,0 +1,669 @@
+{
+  "profiles": [
+    {
+      "id": "4c66164b-ce46-40b3-aaca-19836cd93050",
+      "key": "ethan",
+      "old_avatar": "82b07fcb-8c1a-4419-b59c-66214a18453a",
+      "old_cover": "c959760f-154d-41af-9a88-cb9abc353254",
+      "avatar": "44673144-7ccb-46fd-8665-f4dba50dae22",
+      "cover": "f6fdbca7-60f4-49dc-8c21-108e1162fb2d"
+    },
+    {
+      "id": "a82179b9-ce88-4fc4-b369-3b7fc533b5af",
+      "key": "amelia",
+      "old_avatar": "5593f208-519c-4cf8-8ac3-dadebf6c4cef",
+      "old_cover": "c58642c0-9677-448a-a16f-bbfd64f2dd72",
+      "avatar": "a8ee2f76-06cb-4f2a-abde-bed3a61075f2",
+      "cover": "355199e2-741d-41ce-9671-bd3f91419580"
+    },
+    {
+      "id": "c5b50bfe-a022-4d20-b2ad-0f9813cf09c2",
+      "key": "noah",
+      "old_avatar": "89da5967-8619-4dc0-8bc6-4f4918a200b6",
+      "old_cover": "984d89d2-2d9e-48c8-ae48-8eb0b7ea2623",
+      "avatar": "d66d12a0-cf58-4917-9463-f7f80227f62a",
+      "cover": "be55dfa6-4c77-4a8e-8bba-7b3416a0b00d"
+    },
+    {
+      "id": "80c8d83f-fe62-4645-8634-bfccd746206c",
+      "key": "lucas",
+      "old_avatar": "5d6d4465-0ac3-4c52-a221-a1f25f58b9a0",
+      "old_cover": "fad1f1dd-3760-4ab7-af2f-aa7b1a1698bc",
+      "avatar": "e40fb5b2-4bf4-4f33-8077-077d497e1d4c",
+      "cover": "9910a0e2-73ba-4e6d-817d-cbce49e21b32"
+    },
+    {
+      "id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "key": "maya",
+      "old_avatar": "b29cb19f-3123-42a1-ab77-1b026bb6c421",
+      "old_cover": "c01ed7cf-f47c-4226-a389-0db1fb9f7b21",
+      "avatar": "90620314-2195-498e-a65d-60e9560dcf74",
+      "cover": "d82fa581-722d-4b1b-b95e-1190cf8a883c"
+    },
+    {
+      "id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "key": "sophie",
+      "old_avatar": "e2a5ea1e-11be-481e-8626-be55ebe2e6ff",
+      "old_cover": "6e0c7f8b-e2c6-4388-b764-83e2ff4c4652",
+      "avatar": "84b8d93a-1ef9-4d4a-9d41-c43fe186501c",
+      "cover": "ecca82ea-d32d-4d31-bf6f-7fda36d06933"
+    },
+    {
+      "id": "c77b0fe4-c66f-49f6-8de8-eda9da0038cf",
+      "key": "ava",
+      "old_avatar": "c9a1f816-5a62-4384-afdc-1df1b353961d",
+      "old_cover": "f8e1b7fe-4d8f-4933-801f-fa72504cad4b",
+      "avatar": "44c9e0fc-3fdf-4216-a53a-e77437b4839d",
+      "cover": "9f73af3d-a8a2-4868-bea3-99ed8aeba0f4"
+    },
+    {
+      "id": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+      "key": "olivia",
+      "old_avatar": "0ebd5dd1-3192-4941-ae90-4ff106bf67ae",
+      "old_cover": "279dcbd3-5e32-4186-8c1e-11e0d878f595",
+      "avatar": "b6337878-c304-447e-a298-f23ba381736b",
+      "cover": "8ed9b484-d6bc-4ac9-8f81-1ae188bbcc5c"
+    }
+  ],
+  "posts": [
+    {
+      "id": "ac5875ce-1461-4bea-8c11-c719137df332",
+      "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "kind": "post",
+      "old_media": "60351d6a-01bf-438f-9431-3fc20a597ab7",
+      "old_thumb": null,
+      "old_body": "A quiet corner and a little time to pause. What helps you make space for practice at home?\n\nPhoto: KATRIN BOLOVTSOVA / Pexels (licensed stock image).\nhttps://www.pexels.com/photo/woman-practicing-yoga-4050218/",
+      "body": "A clear corner of the room and a little time to pause. What helps you make space for practice at home?",
+      "media_id": "60351d6a-01bf-438f-9431-3fc20a597ab7",
+      "thumbnail_media_id": null,
+      "replaced": false,
+      "sha256": null
+    },
+    {
+      "id": "563400c5-5244-4a89-9a7d-8fb61f79b330",
+      "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "kind": "post",
+      "old_media": "58640eba-308f-4960-a68d-99a48e1737f1",
+      "old_thumb": null,
+      "old_body": "A mat, a slow breath, and room to begin. Share the small routine that fits your day.\n\nPhoto: Pavel Danilyuk / Pexels (licensed stock image).\nhttps://www.pexels.com/photo/woman-sitting-on-blue-yoga-mat-while-meditating-7801498/",
+      "body": "A blue mat, an easy seat and a slower start. What small routine fits into your morning?",
+      "media_id": "58640eba-308f-4960-a68d-99a48e1737f1",
+      "thumbnail_media_id": null,
+      "replaced": false,
+      "sha256": null
+    },
+    {
+      "id": "9ebcaaa9-dfc4-4368-a73c-1cad4fb99800",
+      "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "kind": "post",
+      "old_media": "491120c0-7c80-4098-81f4-8a62763ddacb",
+      "old_thumb": null,
+      "old_body": "A moment of stillness outside can change the pace of an afternoon. Where do you like to unwind?\n\nPhoto: Yan Krukau / Pexels (licensed stock image).\nhttps://www.pexels.com/photo/a-woman-meditating-while-sitting-on-a-yoga-mat-4457936/",
+      "body": "Taking stillness outside for a change. Notice the light, the ground and the space around you before moving on.",
+      "media_id": "491120c0-7c80-4098-81f4-8a62763ddacb",
+      "thumbnail_media_id": null,
+      "replaced": false,
+      "sha256": null
+    },
+    {
+      "id": "4324feb2-30b1-472f-9a43-e091cd4a89ef",
+      "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "kind": "post",
+      "old_media": "49bf9198-7c15-4131-a20f-b885a76afc8e",
+      "old_thumb": null,
+      "old_body": "Movement inspiration for a slower day. Take time to notice what feels comfortable for you.\n\nPhoto: Thirdman / Pexels (licensed stock image).\nhttps://www.pexels.com/photo/woman-in-black-sports-bra-lying-on-a-yoga-mat-while-meditating-6958062/",
+      "body": "Rest is part of the practice. A few quiet moments on the mat can be a good place to finish.",
+      "media_id": "49bf9198-7c15-4131-a20f-b885a76afc8e",
+      "thumbnail_media_id": null,
+      "replaced": false,
+      "sha256": null
+    },
+    {
+      "id": "06f28fea-7709-43a0-836c-7f979f0061fa",
+      "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "kind": "post",
+      "old_media": "92cef98d-0faf-46e6-8f30-a090f41e4665",
+      "old_thumb": null,
+      "old_body": "A small pause between busy moments. What music or silence do you enjoy during practice?\n\nPhoto: Ivan S / Pexels (licensed stock image).\nhttps://www.pexels.com/photo/a-woman-meditating-over-a-yoga-mat-6648586/",
+      "body": "Some days call for music; others call for silence. What do you enjoy in the background when you practise?",
+      "media_id": "92cef98d-0faf-46e6-8f30-a090f41e4665",
+      "thumbnail_media_id": null,
+      "replaced": false,
+      "sha256": null
+    },
+    {
+      "id": "b89cb16c-1b7f-4c6c-8f0a-cc030b59d9c1",
+      "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "kind": "post",
+      "old_media": "389dc4b3-2cb6-4364-9e0e-cb275cf5f6e6",
+      "old_thumb": null,
+      "old_body": "Time on the mat can also be time to connect. Invite a friend to share a gentle routine.\n\nPhoto: Yan Krukau / Pexels (licensed stock image).\nhttps://www.pexels.com/photo/woman-sitting-on-yoga-mat-while-meditating-4457940/",
+      "body": "Practice can be a reason to connect. Invite a friend, keep the pace gentle and leave time for a conversation afterwards.",
+      "media_id": "389dc4b3-2cb6-4364-9e0e-cb275cf5f6e6",
+      "thumbnail_media_id": null,
+      "replaced": false,
+      "sha256": null
+    },
+    {
+      "id": "7794183c-cf6c-4203-ad26-7a6cdeaef9ef",
+      "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "kind": "video",
+      "old_media": "f58a9820-8b15-4b9e-a7fb-783aeb192bab",
+      "old_thumb": "b3901139-74f4-4426-be28-0c2b9e33d19d",
+      "old_body": "A little inspiration for time on the mat: steady movement and a change of pace. What helps you start your practice?\n\nFootage: Mikhail Nilov / Pexels (licensed stock video).\nhttps://www.pexels.com/video/video-of-a-woman-doing-stretching-7531380/",
+      "body": "Movement inspiration for an unhurried day. Find a comfortable range and give yourself time between transitions.",
+      "media_id": "f58a9820-8b15-4b9e-a7fb-783aeb192bab",
+      "thumbnail_media_id": "b3901139-74f4-4426-be28-0c2b9e33d19d",
+      "replaced": false,
+      "sha256": null
+    },
+    {
+      "id": "cf522fa2-544b-459d-8808-08bc3d464f60",
+      "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "kind": "video",
+      "old_media": "e79752ed-dba8-4dd1-900d-ab653bf614cc",
+      "old_thumb": "dc03ef7a-87e5-42cc-b351-75599364b6a8",
+      "old_body": "A short moment of movement inspiration for a quiet afternoon. Save ideas you enjoy and share your own routine.\n\nFootage: Miriam Alonso / Pexels (licensed stock video).\nhttps://www.pexels.com/video/woman-doing-yoga-while-stretching-her-legs-7590846/",
+      "body": "A short floor-stretch sequence to watch when the day feels busy. There is no need to rush from one position to the next.",
+      "media_id": "e79752ed-dba8-4dd1-900d-ab653bf614cc",
+      "thumbnail_media_id": "dc03ef7a-87e5-42cc-b351-75599364b6a8",
+      "replaced": false,
+      "sha256": null
+    },
+    {
+      "id": "a8f28d62-f407-4b81-99bd-aea42be637ca",
+      "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "kind": "post",
+      "old_media": null,
+      "old_thumb": null,
+      "old_body": "Today I made time for a slower practice: a few gentle stretches, steady breathing, and a quiet moment before the day began. Small routines can make a real difference.",
+      "body": "Today I made time for a slower practice: a few gentle stretches, steady breathing, and a quiet moment before the day began. Small routines can make a real difference.",
+      "media_id": null,
+      "thumbnail_media_id": null,
+      "replaced": false,
+      "sha256": null
+    },
+    {
+      "id": "52c92880-1b2a-4b7d-9464-297025350a9d",
+      "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "kind": "video",
+      "old_media": "1ae8a2b4-41f7-4dc4-8d5e-f25b1d6cf1eb",
+      "old_thumb": "a9cd3a1f-267a-4241-a5b2-c9d8e474d3b0",
+      "old_body": "A quiet stretch and a little time on the mat.\n\nLicensed stock footage: Miriam Alonso / Pexels. Source: https://www.pexels.com/video/woman-doing-yoga-while-stretching-her-legs-7590846/",
+      "body": "A room full of different starting points. Steady feet, patient practice and no need to match the person beside you.",
+      "media_id": "96d75c42-1ab4-4d97-9d66-270d48112b8c",
+      "thumbnail_media_id": "4c8376b2-61c9-45c5-8954-1da90d3edb47",
+      "replaced": true,
+      "sha256": "ca6a622a28f67b1be387e3fd80c59dc4f854f5d8915181645bc80617d158e2c6"
+    },
+    {
+      "id": "6bf15ae0-10a6-4ab4-b931-de9916e7590b",
+      "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "kind": "post",
+      "old_media": "46841852-7cd8-4972-8261-33f5d3cd6e3c",
+      "old_thumb": null,
+      "old_body": "A quiet corner and a little room to breathe. What helps you make time for the mat?\n\nPhoto: Vitalii Abakumov / Pexels. https://www.pexels.com/photo/yoga-and-fitness-mat-on-a-light-floor-on-a-sunny-day-training-and-workout-in-home-16143600/",
+      "body": "Practising together has its own rhythm. A little space between the mats, an unhurried pace, and room for everyone to begin.",
+      "media_id": "527604b0-1d52-4bad-b0a3-db3046f34e74",
+      "thumbnail_media_id": null,
+      "replaced": true,
+      "sha256": "25e93ba8a405ccaf58e89dec12c115d9d76e226c679f77b2fb6d6cb282fcbe20"
+    },
+    {
+      "id": "d8596653-aca9-4ca8-ae14-73553b295d84",
+      "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "kind": "post",
+      "old_media": "18665ff7-d4b3-4d61-9e89-a0b6848d7e89",
+      "old_thumb": null,
+      "old_body": "A gentle reminder: a short practice still counts. Start with a comfortable stretch and listen to your body.\n\nPhoto: Anete Lusina / Pexels. https://www.pexels.com/photo/rolled-yoga-mat-and-bottle-of-water-in-sunlight-4793328/",
+      "body": "Stillness belongs in a practice too. A comfortable seat and a few easy breaths can be enough for today.",
+      "media_id": "952eac1b-678a-42db-9dcb-fcbb362acab6",
+      "thumbnail_media_id": null,
+      "replaced": true,
+      "sha256": "022895015983a4037c6cf50355f4354aa26b2f3f1f8698c2127fbdc1ea778902"
+    },
+    {
+      "id": "be9ccd46-e53e-4f76-8aa3-5cd2a8f15c57",
+      "author_id": "c77b0fe4-c66f-49f6-8de8-eda9da0038cf",
+      "kind": "post",
+      "old_media": "339160c8-4872-4520-9868-a597359908b0",
+      "old_thumb": null,
+      "old_body": "Leaving a little space in the day for movement and reflection. What are you grateful for today?\n\nPhoto: Marta Dzedyshko / Pexels. https://www.pexels.com/photo/cup-of-coffee-near-green-leaf-7175569/",
+      "body": "The quiet part of practice: a cup of tea, one line in a journal, and absolutely no hurry. The cat has the resting part figured out.",
+      "media_id": "247868ec-e82e-468a-90fb-5c347b2d1301",
+      "thumbnail_media_id": null,
+      "replaced": true,
+      "sha256": "966c8c576022a078e4be83a6254e2de1fa1c340ef66178804d4ec59dd45f7904"
+    },
+    {
+      "id": "ed60d3a9-b59e-478b-ad96-02c0d7e86c6e",
+      "author_id": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+      "kind": "post",
+      "old_media": "5658f54a-0c38-474d-81b8-f4d831f0b6f9",
+      "old_thumb": null,
+      "old_body": "Today’s inspiration: soft light, a mat and a slower pace. Saving a few mindful minutes for the morning.\n\nPhoto: Lynda Sanchez / Pexels. https://www.pexels.com/photo/green-potted-plant-1777813/",
+      "body": "A little shade, fresh air and time away from the screen. This is the mood for a slower start to the day.",
+      "media_id": "335921d1-1b6b-4adb-9418-766c4d2e767b",
+      "thumbnail_media_id": null,
+      "replaced": true,
+      "sha256": "e2d2bbbe03e0489fa2e52775fc803efecff6588cf153ab956c2625ae4452c2cc"
+    },
+    {
+      "id": "45885805-cd9c-421b-86ae-5b536663809b",
+      "author_id": "4c66164b-ce46-40b3-aaca-19836cd93050",
+      "kind": "post",
+      "old_media": "91dcde92-e026-4a2e-8e86-abfec0b9d587",
+      "old_thumb": null,
+      "old_body": "Movement first, coffee later. Small routines make the day feel a little more grounded.\n\nPhoto: Andreas Ebner / Pexels. https://www.pexels.com/photo/mountains-near-the-ocean-13721957/",
+      "body": "An idea for desk days: pause, uncurl, and make some room to move. Keep every stretch easy rather than chasing a bigger shape.",
+      "media_id": "b4a33c39-9d6f-4824-be17-84b46dab047e",
+      "thumbnail_media_id": null,
+      "replaced": true,
+      "sha256": "e05e1d9032658526b6cdf393389a576b4eabcaecdab2d6f4bca8dc40db41af5d"
+    },
+    {
+      "id": "37154958-2fa3-4c80-9b5b-124f99fc04d6",
+      "author_id": "a82179b9-ce88-4fc4-b369-3b7fc533b5af",
+      "kind": "post",
+      "old_media": "6b5e9c1f-03cb-414f-8674-01b172a4e9d3",
+      "old_thumb": null,
+      "old_body": "A little greenery makes a practice corner feel calmer. What is one small ritual you enjoy?\n\nPhoto: Boris Ulzibat / Pexels. https://www.pexels.com/photo/landscape-photography-of-mountain-lake-3055497/",
+      "body": "Weekend mood: a few friends, colourful mats and time to catch up before moving. The dog gets the best resting spot.",
+      "media_id": "ed705765-76c0-48ab-9345-77b1bcd7420a",
+      "thumbnail_media_id": null,
+      "replaced": true,
+      "sha256": "583d60846249a38963e145fc27624ea76746602c7f06c92a6b39a1a7a4f8abf2"
+    },
+    {
+      "id": "568002a3-f611-4d12-8744-82b87dfc8f0c",
+      "author_id": "c5b50bfe-a022-4d20-b2ad-0f9813cf09c2",
+      "kind": "post",
+      "old_media": "23cf4d16-96f7-4166-87d2-4e830a19e5b0",
+      "old_thumb": null,
+      "old_body": "Nature has a good way of reminding us to slow down. Taking that feeling back to the mat.\n\nPhoto: Vitalii Abakumov / Pexels. https://www.pexels.com/photo/yoga-and-fitness-mat-on-a-light-floor-on-a-sunny-day-training-and-workout-in-home-16143600/",
+      "body": "Different people, different poses, the same patch of grass. Outdoor practice feels more welcoming when everyone can move at their own pace.",
+      "media_id": "d6565c04-9325-455a-80e3-a28a8ddcf47a",
+      "thumbnail_media_id": null,
+      "replaced": true,
+      "sha256": "8763343a52021bd6d65016bee72bfce2afef4e54207a06f257a3238d7ce0b3cc"
+    },
+    {
+      "id": "ef1ae1ed-71cd-41f5-8e57-5995042480ed",
+      "author_id": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+      "kind": "video",
+      "old_media": "5aad91b0-0ea1-4e2d-abc8-0402621d8b67",
+      "old_thumb": "67b979e5-0f1b-462d-a737-8dca2194a623",
+      "old_body": "A gentle stretching idea for a slower day. Move only within a comfortable range.\n\nVideo: Mikhail Nilov / Pexels. https://www.pexels.com/video/video-of-a-woman-doing-stretching-7531380/",
+      "body": "Advanced balance inspiration by the water. This shoulder-stand sequence is not a beginner tutorial; build the foundations with a qualified teacher.",
+      "media_id": "1bada141-1a68-4013-98d0-34a4421a79d0",
+      "thumbnail_media_id": "a13ce861-814c-41b2-a15d-41203bcead98",
+      "replaced": true,
+      "sha256": "741c3a71dd1f783f5286b4655fa09a408d42f47050f6ad0d1db6c822f1abb80f"
+    },
+    {
+      "id": "8f410f42-6f75-48cd-acaa-e756bc8a6a4f",
+      "author_id": "4c66164b-ce46-40b3-aaca-19836cd93050",
+      "kind": "video",
+      "old_media": "b49016ab-6957-4561-a56c-46703b968f8c",
+      "old_thumb": "074d190c-a13c-4186-83da-9d389587e3ad",
+      "old_body": "A little floor mobility inspiration. What is your favourite way to wind down after a busy day?\n\nVideo: Miriam Alonso / Pexels. https://www.pexels.com/video/woman-doing-yoga-while-stretching-her-legs-7590846/",
+      "body": "A tiny pause for the shoulders between everyday tasks. Gentle movement at home does not need a big setup.",
+      "media_id": "96e1bc2f-21a3-457e-94eb-1f69c0519ccf",
+      "thumbnail_media_id": "a1567c32-d78f-428d-b8fa-61ec898270d7",
+      "replaced": true,
+      "sha256": "675818182320dfef9508edad70d63e6850b3458b4652e57984f10240a8c6664a"
+    },
+    {
+      "id": "3efa84e0-dfac-4447-8219-441e84152d2b",
+      "author_id": "a82179b9-ce88-4fc4-b369-3b7fc533b5af",
+      "kind": "video",
+      "old_media": "a4abf5c7-2c63-4264-bdb2-35bde046fef1",
+      "old_thumb": "b24f4dd6-34fe-4bd8-87ce-8faddf66c2c7",
+      "old_body": "A few seconds of waves and an invitation to take a comfortable breath.\n\nVideo: Petra Nesti / Pexels. https://www.pexels.com/video/waves-on-beach-13641847/",
+      "body": "A few seconds of waves between busy moments. Let the next breath find its own comfortable pace.",
+      "media_id": "a4abf5c7-2c63-4264-bdb2-35bde046fef1",
+      "thumbnail_media_id": "b24f4dd6-34fe-4bd8-87ce-8faddf66c2c7",
+      "replaced": false,
+      "sha256": null
+    },
+    {
+      "id": "ec32a5c5-fec1-409a-b770-f3766d52ee18",
+      "author_id": "80c8d83f-fe62-4645-8634-bfccd746206c",
+      "kind": "post",
+      "old_media": "a37217db-7d7d-45f7-8e7d-7aba4049701c",
+      "old_thumb": null,
+      "old_body": "Keeping the practice simple: roll out the mat, take a comfortable breath and see how the day feels. What helps you keep a little consistency?\n\nPhoto: Anete Lusina / Pexels. https://www.pexels.com/photo/rolled-yoga-mat-and-bottle-of-water-in-sunlight-4793328/",
+      "body": "The everyday part of feeling good: something fresh to cook, someone to share the kitchen with, and no rush to the next thing.",
+      "media_id": "681d4e72-416a-4e28-a210-36211ddd7dee",
+      "thumbnail_media_id": null,
+      "replaced": true,
+      "sha256": "774d005ddb33c3a327a586391ed6e038f7b08427d1043a26286feeb263a6e450"
+    }
+  ],
+  "comments": [
+    {
+      "id": "ae2e23f9-87d2-42d7-ab09-f5efb771b9a5",
+      "post_id": "7794183c-cf6c-4203-ad26-7a6cdeaef9ef",
+      "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "old_body": "A lovely reminder to make time for movement. What is your favorite part of a gentle practice?",
+      "body": "I like that this starts slowly. Leaving a little space between movements makes the whole practice feel less rushed."
+    },
+    {
+      "id": "f22ac70f-6a70-46c3-aba3-35f2c970e8c5",
+      "post_id": "a8f28d62-f407-4b81-99bd-aea42be637ca",
+      "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "old_body": "A lovely reminder to slow down. I am making room for a gentle practice today too.",
+      "body": "The idea of starting before the day gets noisy really appeals to me. A short routine sounds easier to keep up."
+    },
+    {
+      "id": "4c1dc892-3bd0-4514-832a-54523a82dab7",
+      "post_id": "b89cb16c-1b7f-4c6c-8f0a-cc030b59d9c1",
+      "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "old_body": "A peaceful moment. Thanks for sharing your practice.",
+      "body": "Practising with a friend would make it much easier to put the phone away for a while."
+    },
+    {
+      "id": "a9483399-20a2-49ec-aa49-06c84b853162",
+      "post_id": "6bf15ae0-10a6-4ab4-b931-de9916e7590b",
+      "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "old_body": "The softer pace is such a good reminder. Making a little space for this today.",
+      "body": "The space between the mats is lovely. Everyone has room to settle into their own version of the pose."
+    },
+    {
+      "id": "dde13c55-b434-4256-85bb-cc7566df9f40",
+      "post_id": "d8596653-aca9-4ca8-ae14-73553b295d84",
+      "author_id": "c77b0fe4-c66f-49f6-8de8-eda9da0038cf",
+      "old_body": "Saving this for my next quiet moment. Thank you for sharing the inspiration.",
+      "body": "Lovely to see a quieter seated practice here. It makes the studio feel welcoming at every age."
+    },
+    {
+      "id": "a79d4caf-0726-46f3-bf7f-2ef674f4d6ac",
+      "post_id": "be9ccd46-e53e-4f76-8aa3-5cd2a8f15c57",
+      "author_id": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+      "old_body": "A few mindful minutes can make a day feel more grounded.",
+      "body": "The sleepy cat beside the journal is my favourite detail. A single line after practice feels like a manageable habit."
+    },
+    {
+      "id": "4ecfaf98-0cc5-4d70-aaad-e0e899894448",
+      "post_id": "ed60d3a9-b59e-478b-ad96-02c0d7e86c6e",
+      "author_id": "4c66164b-ce46-40b3-aaca-19836cd93050",
+      "old_body": "Love the calm mood here. A gentle start sounds just right.",
+      "body": "The shade under those trees looks so inviting. I would happily swap a screen break for a few minutes there."
+    },
+    {
+      "id": "b33011ae-d1b0-4fcf-a74f-cc88f65016d8",
+      "post_id": "45885805-cd9c-421b-86ae-5b536663809b",
+      "author_id": "a82179b9-ce88-4fc4-b369-3b7fc533b5af",
+      "old_body": "This is a lovely reminder to keep practice simple and comfortable.",
+      "body": "A gentle overhead stretch is such a useful reminder after sitting at a laptop. Keeping it comfortable is the key."
+    },
+    {
+      "id": "f23719b8-d147-46b7-b3be-2db4c384e997",
+      "post_id": "37154958-2fa3-4c80-9b5b-124f99fc04d6",
+      "author_id": "c5b50bfe-a022-4d20-b2ad-0f9813cf09c2",
+      "old_body": "The softer pace is such a good reminder. Making a little space for this today.",
+      "body": "Three mats, one very relaxed dog! Catching up before practice sounds like a great weekend plan."
+    },
+    {
+      "id": "66f68d31-a8be-4182-bbe2-036f3604a605",
+      "post_id": "568002a3-f611-4d12-8744-82b87dfc8f0c",
+      "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "old_body": "Saving this for my next quiet moment. Thank you for sharing the inspiration.",
+      "body": "I like how everyone is holding a different pose. An outdoor group does not have to move in perfect unison."
+    },
+    {
+      "id": "211f91c3-e680-4080-934f-a5a13d6c5c23",
+      "post_id": "ef1ae1ed-71cd-41f5-8e57-5995042480ed",
+      "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "old_body": "A few mindful minutes can make a day feel more grounded.",
+      "body": "Interesting to see how much preparation comes before the balance. Definitely one to build towards with a teacher."
+    },
+    {
+      "id": "54c97482-af7a-485f-bcea-98a0fe642a8f",
+      "post_id": "8f410f42-6f75-48cd-acaa-e756bc8a6a4f",
+      "author_id": "c77b0fe4-c66f-49f6-8de8-eda9da0038cf",
+      "old_body": "Love the calm mood here. A gentle start sounds just right.",
+      "body": "This little seated shoulder break would fit between tasks. The simple home setup makes it feel approachable."
+    },
+    {
+      "id": "afd3955d-8d0a-42d9-abda-27de2f139f5e",
+      "post_id": "3efa84e0-dfac-4447-8219-441e84152d2b",
+      "author_id": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+      "old_body": "This is a lovely reminder to keep practice simple and comfortable.",
+      "body": "The rhythm of those waves is enough on its own. Nice to have a moment here without background music."
+    },
+    {
+      "id": "d8f41082-a7af-422d-824a-74927b838232",
+      "post_id": "568002a3-f611-4d12-8744-82b87dfc8f0c",
+      "author_id": "80c8d83f-fe62-4645-8634-bfccd746206c",
+      "old_body": "A lovely reminder to bring a little of that calm back to the mat.",
+      "body": "A patch of grass and a bit of company can change the mood of a practice. The palm trees are a lovely bonus."
+    },
+    {
+      "id": "053133ce-6e60-42e9-ac9b-b94e2fc8a57c",
+      "post_id": "ec32a5c5-fec1-409a-b770-f3766d52ee18",
+      "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "old_body": "Small, comfortable steps are a good place to begin.",
+      "body": "Cooking together is a good reminder that wellbeing includes the ordinary parts of the day too."
+    },
+    {
+      "id": "1b445cc0-39be-4103-a940-2c1f044b8b79",
+      "post_id": "ec32a5c5-fec1-409a-b770-f3766d52ee18",
+      "author_id": "c77b0fe4-c66f-49f6-8de8-eda9da0038cf",
+      "old_body": "A little consistency goes a long way. Saving this reminder.",
+      "body": "Those tomatoes and greens look like a lovely start to dinner. Sharing the kitchen makes the routine feel less like a chore."
+    }
+  ],
+  "assets": [
+    {
+      "id": "90620314-2195-498e-a65d-60e9560dcf74",
+      "purpose": "avatar",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "sha256": "a2578892aebfa9deb0978cebb0e6bc38a8e7cd9fc049baba7e976957071c1101"
+    },
+    {
+      "id": "44c9e0fc-3fdf-4216-a53a-e77437b4839d",
+      "purpose": "avatar",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "c77b0fe4-c66f-49f6-8de8-eda9da0038cf",
+      "sha256": "cc946f497c24021c7ca3c7c21829ad7db8f7d41f343d2f10e42532532b5f9136"
+    },
+    {
+      "id": "ed705765-76c0-48ab-9345-77b1bcd7420a",
+      "purpose": "post",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "a82179b9-ce88-4fc4-b369-3b7fc533b5af",
+      "sha256": "583d60846249a38963e145fc27624ea76746602c7f06c92a6b39a1a7a4f8abf2"
+    },
+    {
+      "id": "247868ec-e82e-468a-90fb-5c347b2d1301",
+      "purpose": "post",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "c77b0fe4-c66f-49f6-8de8-eda9da0038cf",
+      "sha256": "966c8c576022a078e4be83a6254e2de1fa1c340ef66178804d4ec59dd45f7904"
+    },
+    {
+      "id": "527604b0-1d52-4bad-b0a3-db3046f34e74",
+      "purpose": "post",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "sha256": "25e93ba8a405ccaf58e89dec12c115d9d76e226c679f77b2fb6d6cb282fcbe20"
+    },
+    {
+      "id": "952eac1b-678a-42db-9dcb-fcbb362acab6",
+      "purpose": "post",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "sha256": "022895015983a4037c6cf50355f4354aa26b2f3f1f8698c2127fbdc1ea778902"
+    },
+    {
+      "id": "335921d1-1b6b-4adb-9418-766c4d2e767b",
+      "purpose": "post",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+      "sha256": "e2d2bbbe03e0489fa2e52775fc803efecff6588cf153ab956c2625ae4452c2cc"
+    },
+    {
+      "id": "b4a33c39-9d6f-4824-be17-84b46dab047e",
+      "purpose": "post",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "4c66164b-ce46-40b3-aaca-19836cd93050",
+      "sha256": "e05e1d9032658526b6cdf393389a576b4eabcaecdab2d6f4bca8dc40db41af5d"
+    },
+    {
+      "id": "d6565c04-9325-455a-80e3-a28a8ddcf47a",
+      "purpose": "post",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "c5b50bfe-a022-4d20-b2ad-0f9813cf09c2",
+      "sha256": "8763343a52021bd6d65016bee72bfce2afef4e54207a06f257a3238d7ce0b3cc"
+    },
+    {
+      "id": "681d4e72-416a-4e28-a210-36211ddd7dee",
+      "purpose": "post",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "80c8d83f-fe62-4645-8634-bfccd746206c",
+      "sha256": "774d005ddb33c3a327a586391ed6e038f7b08427d1043a26286feeb263a6e450"
+    },
+    {
+      "id": "84b8d93a-1ef9-4d4a-9d41-c43fe186501c",
+      "purpose": "avatar",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "sha256": "ba0b8556e5201bf91919b543f4aaa99956beb52ff62754b406e7cb4b135b5890"
+    },
+    {
+      "id": "b6337878-c304-447e-a298-f23ba381736b",
+      "purpose": "avatar",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+      "sha256": "e6338d0d3adb358984a93653d5d50515d09944867dfd555b5b6a5119de9e6cb8"
+    },
+    {
+      "id": "a8ee2f76-06cb-4f2a-abde-bed3a61075f2",
+      "purpose": "avatar",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "a82179b9-ce88-4fc4-b369-3b7fc533b5af",
+      "sha256": "e288ee889ed1e06209c85cd6f67bdc1290a8d1b609f958c0a0b160cf1f8f645a"
+    },
+    {
+      "id": "44673144-7ccb-46fd-8665-f4dba50dae22",
+      "purpose": "avatar",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "4c66164b-ce46-40b3-aaca-19836cd93050",
+      "sha256": "bfeae82db72f5de70f316318674ddbf40f8ad24302d30da37993763846ba51d7"
+    },
+    {
+      "id": "e40fb5b2-4bf4-4f33-8077-077d497e1d4c",
+      "purpose": "avatar",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "80c8d83f-fe62-4645-8634-bfccd746206c",
+      "sha256": "a0fa38dc92b92c08d87691197f00af986df6f14e907ab9d5ec32edd1a1f8d62b"
+    },
+    {
+      "id": "d66d12a0-cf58-4917-9463-f7f80227f62a",
+      "purpose": "avatar",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "c5b50bfe-a022-4d20-b2ad-0f9813cf09c2",
+      "sha256": "bf687af4b6df27c542ed04137c7a85820aa4cfb8e43f1c3a1767bc2da60f2c95"
+    },
+    {
+      "id": "d82fa581-722d-4b1b-b95e-1190cf8a883c",
+      "purpose": "profile_cover",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "sha256": "4ac50c3f70c6cf699323380bcb03d01cbf9d24e6bc1be085fd6051b3210f5d73"
+    },
+    {
+      "id": "ecca82ea-d32d-4d31-bf6f-7fda36d06933",
+      "purpose": "profile_cover",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "sha256": "9838b8b2f4b3b5ca009ec0455b7d34c64918729fd19fc69aa8bfeab29f43706b"
+    },
+    {
+      "id": "9f73af3d-a8a2-4868-bea3-99ed8aeba0f4",
+      "purpose": "profile_cover",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "c77b0fe4-c66f-49f6-8de8-eda9da0038cf",
+      "sha256": "9acddda4bf405c834be217fecf38be940804329abf13621f8722d5e06ff914d8"
+    },
+    {
+      "id": "9910a0e2-73ba-4e6d-817d-cbce49e21b32",
+      "purpose": "profile_cover",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "80c8d83f-fe62-4645-8634-bfccd746206c",
+      "sha256": "7b0a110aed3a2a83eddbc6f39a8d15db976059274c504abe1feca7014cf51b46"
+    },
+    {
+      "id": "8ed9b484-d6bc-4ac9-8f81-1ae188bbcc5c",
+      "purpose": "profile_cover",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+      "sha256": "653712d10c3208450451718e610e48cfb323c5d77303f4fa8dc0462394ef551f"
+    },
+    {
+      "id": "f6fdbca7-60f4-49dc-8c21-108e1162fb2d",
+      "purpose": "profile_cover",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "4c66164b-ce46-40b3-aaca-19836cd93050",
+      "sha256": "97b3f0bc7b5038e4cd0f3274e94889ca79a7f0671c3786f7e9f0205b4abc3a56"
+    },
+    {
+      "id": "355199e2-741d-41ce-9671-bd3f91419580",
+      "purpose": "profile_cover",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "a82179b9-ce88-4fc4-b369-3b7fc533b5af",
+      "sha256": "af5912f491dce4bef8b90a430bc7279b888af1f81c77418cb5b8ebede0b5ff95"
+    },
+    {
+      "id": "be55dfa6-4c77-4a8e-8bba-7b3416a0b00d",
+      "purpose": "profile_cover",
+      "old_owner": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "owner": "c5b50bfe-a022-4d20-b2ad-0f9813cf09c2",
+      "sha256": "0681bf1e66dab7d2dbad8c4a0e41026fd145511f150d6e8c4a77268754f12e1b"
+    },
+    {
+      "id": "96d75c42-1ab4-4d97-9d66-270d48112b8c",
+      "purpose": "video",
+      "old_owner": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "owner": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "sha256": "ca6a622a28f67b1be387e3fd80c59dc4f854f5d8915181645bc80617d158e2c6"
+    },
+    {
+      "id": "4c8376b2-61c9-45c5-8954-1da90d3edb47",
+      "purpose": "post",
+      "old_owner": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "owner": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "sha256": "38a477c30b28fb9a28d3c2dc1258e57682c92571545490d82f2a04e27f26115c"
+    },
+    {
+      "id": "1bada141-1a68-4013-98d0-34a4421a79d0",
+      "purpose": "video",
+      "old_owner": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+      "owner": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+      "sha256": "741c3a71dd1f783f5286b4655fa09a408d42f47050f6ad0d1db6c822f1abb80f"
+    },
+    {
+      "id": "a13ce861-814c-41b2-a15d-41203bcead98",
+      "purpose": "post",
+      "old_owner": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+      "owner": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+      "sha256": "f639e2b7ba00ff127d5d15b7c865b13202fbf192fc49e590b1048a82cea674b5"
+    },
+    {
+      "id": "96e1bc2f-21a3-457e-94eb-1f69c0519ccf",
+      "purpose": "video",
+      "old_owner": "4c66164b-ce46-40b3-aaca-19836cd93050",
+      "owner": "4c66164b-ce46-40b3-aaca-19836cd93050",
+      "sha256": "675818182320dfef9508edad70d63e6850b3458b4652e57984f10240a8c6664a"
+    },
+    {
+      "id": "a1567c32-d78f-428d-b8fa-61ec898270d7",
+      "purpose": "post",
+      "old_owner": "4c66164b-ce46-40b3-aaca-19836cd93050",
+      "owner": "4c66164b-ce46-40b3-aaca-19836cd93050",
+      "sha256": "25867c27c97e49180bc5d631a84377156179e5a311436a89b784d583b868c74a"
+    }
+  ]
+}

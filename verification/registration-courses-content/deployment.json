@@ -1,0 +1,49 @@
+{
+  "verified_at": "2026-12-01",
+  "project_id": "izhhhoaxcbgzvtrdzbhw",
+  "functions": [
+    {
+      "name": "app-api",
+      "version": 11,
+      "status": "ACTIVE",
+      "reachable_files": 10,
+      "source_match": true,
+      "mismatches": []
+    },
+    {
+      "name": "privacy",
+      "version": 3,
+      "status": "ACTIVE",
+      "reachable_files": 2,
+      "source_match": true,
+      "mismatches": []
+    },
+    {
+      "name": "admin",
+      "version": 5,
+      "status": "ACTIVE",
+      "reachable_files": 1,
+      "source_match": true,
+      "mismatches": []
+    }
+  ],
+  "issues_response": [
+    {
+      "issues": [],
+      "checks": [
+        {
+          "type": "security",
+          "status": "complete"
+        },
+        {
+          "type": "performance",
+          "status": "complete"
+        },
+        {
+          "type": "health",
+          "status": "complete"
+        }
+      ]
+    }
+  ]
+}

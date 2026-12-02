@@ -1,0 +1,56 @@
+{
+  "counts": {
+    "likes": 26,
+    "posts": 21,
+    "saves": 26,
+    "ledger": 19,
+    "videos": 6,
+    "profiles": 8,
+    "deleted_comments": 1,
+    "published_comments": 23
+  },
+  "wallets": [
+    {
+      "balance": 50,
+      "user_id": "4c66164b-ce46-40b3-aaca-19836cd93050",
+      "created_at": "2026-12-01T08:54:46.8571+00:00"
+    },
+    {
+      "balance": 70,
+      "user_id": "80c8d83f-fe62-4645-8634-bfccd746206c",
+      "created_at": "2026-12-01T08:28:05.445496+00:00"
+    },
+    {
+      "balance": 50,
+      "user_id": "a82179b9-ce88-4fc4-b369-3b7fc533b5af",
+      "created_at": "2026-12-01T08:54:47.300536+00:00"
+    },
+    {
+      "balance": 70,
+      "user_id": "c5b50bfe-a022-4d20-b2ad-0f9813cf09c2",
+      "created_at": "2026-12-01T08:54:47.662567+00:00"
+    },
+    {
+      "balance": 100,
+      "user_id": "c77b0fe4-c66f-49f6-8de8-eda9da0038cf",
+      "created_at": "2026-12-01T08:36:36.866734+00:00"
+    },
+    {
+      "balance": 0,
+      "user_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6",
+      "created_at": "2026-11-30T09:27:29.980036+00:00"
+    },
+    {
+      "balance": 30,
+      "user_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63",
+      "created_at": "2026-11-30T09:23:43.057636+00:00"
+    },
+    {
+      "balance": 50,
+      "user_id": "ed2ca90e-819a-4082-acef-4aadce82afd2",
+      "created_at": "2026-12-01T08:54:46.397409+00:00"
+    }
+  ],
+  "uncommented_posts": 0,
+  "duplicate_comment_bodies": 0
+}

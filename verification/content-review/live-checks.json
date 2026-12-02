@@ -1,0 +1,87 @@
+[
+  {
+    "name": "comment pending isolation",
+    "id": "772ac66e-a911-417c-bd34-c0e08764c6ca",
+    "pass": true
+  },
+  {
+    "name": "comment pending isolation",
+    "id": "883f9c01-e144-46cb-9a28-c85c019fa58b",
+    "pass": true
+  },
+  {
+    "name": "comment pending isolation",
+    "id": "63d9ae26-6d6c-4cb0-8363-d0c208cc9905",
+    "pass": true
+  },
+  {
+    "name": "comment pending isolation",
+    "id": "92b12e84-ca9b-431a-83f3-e3fbb366520e",
+    "pass": true
+  },
+  {
+    "name": "comment pending isolation",
+    "id": "8a82c616-52a6-47ff-a679-2254859c328b",
+    "pass": true
+  },
+  {
+    "name": "comment pending isolation",
+    "id": "ca768935-c691-4e4d-809c-27ad9664de6c",
+    "pass": true
+  },
+  {
+    "name": "comment pending isolation",
+    "id": "1a5cd855-2659-438a-add4-a0d7988abdc5",
+    "pass": true
+  },
+  {
+    "name": "moderation approval visible to guest",
+    "id": "772ac66e-a911-417c-bd34-c0e08764c6ca",
+    "pass": true
+  },
+  {
+    "name": "moderation approval visible to guest",
+    "id": "883f9c01-e144-46cb-9a28-c85c019fa58b",
+    "pass": true
+  },
+  {
+    "name": "moderation approval visible to guest",
+    "id": "63d9ae26-6d6c-4cb0-8363-d0c208cc9905",
+    "pass": true
+  },
+  {
+    "name": "moderation approval visible to guest",
+    "id": "92b12e84-ca9b-431a-83f3-e3fbb366520e",
+    "pass": true
+  },
+  {
+    "name": "moderation approval visible to guest",
+    "id": "8a82c616-52a6-47ff-a679-2254859c328b",
+    "pass": true
+  },
+  {
+    "name": "moderation approval visible to guest",
+    "id": "ca768935-c691-4e4d-809c-27ad9664de6c",
+    "pass": true
+  },
+  {
+    "name": "moderation approval visible to guest",
+    "id": "1a5cd855-2659-438a-add4-a0d7988abdc5",
+    "pass": true
+  },
+  {
+    "name": "own pending comment deletion and terminal replay",
+    "pass": true,
+    "id": "5937617e-de4e-497f-bbf4-b4f80755947a"
+  },
+  {
+    "name": "comment report exact target review and closure",
+    "pass": true,
+    "id": "2964800b-76bc-49ab-8d77-2af3575fe791"
+  },
+  {
+    "name": "course report exact target review and closure",
+    "pass": true,
+    "id": "de7c6249-e963-4570-9074-bd628bfe059b"
+  }
+]

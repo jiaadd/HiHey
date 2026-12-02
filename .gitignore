@@ -1,0 +1,16 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+*.xcuserstate
+.env
+.env.*
+!.env.example
+Configuration/Local.xcconfig
+node_modules/
+.supabase/
+*.p8
+*.p12
+*.mobileprovision
+
+# Local planning notes, screenshots, and verification artifacts
+.planning/

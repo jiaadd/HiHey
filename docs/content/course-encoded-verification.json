@@ -1,0 +1,78 @@
+{
+  "audio_tracks" : 0,
+  "claim_scope" : "All compressed samples read; final encoded MP4 frames decoded at phase boundaries and last frame. No iOS\/device playback claimed.",
+  "compressed_reader_status" : "completed",
+  "decoded_frames" : [
+    {
+      "actual_seconds" : 0,
+      "height" : 1280,
+      "path" : "\/private\/tmp\/hihey-phase14-stock\/course-encoded-qa\/frame-0000.0s.jpg",
+      "requested_seconds" : 0,
+      "width" : 720
+    },
+    {
+      "actual_seconds" : 7.9000000000000004,
+      "height" : 1280,
+      "path" : "\/private\/tmp\/hihey-phase14-stock\/course-encoded-qa\/frame-0007.9s.jpg",
+      "requested_seconds" : 7.9000000000000004,
+      "width" : 720
+    },
+    {
+      "actual_seconds" : 8,
+      "height" : 1280,
+      "path" : "\/private\/tmp\/hihey-phase14-stock\/course-encoded-qa\/frame-0008.0s.jpg",
+      "requested_seconds" : 8,
+      "width" : 720
+    },
+    {
+      "actual_seconds" : 20,
+      "height" : 1280,
+      "path" : "\/private\/tmp\/hihey-phase14-stock\/course-encoded-qa\/frame-0020.0s.jpg",
+      "requested_seconds" : 20,
+      "width" : 720
+    },
+    {
+      "actual_seconds" : 23.899999999999999,
+      "height" : 1280,
+      "path" : "\/private\/tmp\/hihey-phase14-stock\/course-encoded-qa\/frame-0023.9s.jpg",
+      "requested_seconds" : 23.899999999999999,
+      "width" : 720
+    },
+    {
+      "actual_seconds" : 24,
+      "height" : 1280,
+      "path" : "\/private\/tmp\/hihey-phase14-stock\/course-encoded-qa\/frame-0024.0s.jpg",
+      "requested_seconds" : 24,
+      "width" : 720
+    },
+    {
+      "actual_seconds" : 149.90000000000001,
+      "height" : 1280,
+      "path" : "\/private\/tmp\/hihey-phase14-stock\/course-encoded-qa\/frame-0149.9s.jpg",
+      "requested_seconds" : 149.90000000000001,
+      "width" : 720
+    },
+    {
+      "actual_seconds" : 150,
+      "height" : 1280,
+      "path" : "\/private\/tmp\/hihey-phase14-stock\/course-encoded-qa\/frame-0150.0s.jpg",
+      "requested_seconds" : 150,
+      "width" : 720
+    },
+    {
+      "actual_seconds" : 179.90000000000001,
+      "height" : 1280,
+      "path" : "\/private\/tmp\/hihey-phase14-stock\/course-encoded-qa\/frame-0179.9s.jpg",
+      "requested_seconds" : 179.90000000000001,
+      "width" : 720
+    }
+  ],
+  "duration_seconds" : 180,
+  "first_sample_pts_seconds" : 0.10000000000000001,
+  "height" : 1280,
+  "last_sample_pts_seconds" : 180,
+  "nominal_frame_rate" : 10,
+  "path" : "\/private\/tmp\/hihey-phase14-stock\/three-minute-breathing-reset-720.mp4",
+  "sample_count" : 1804,
+  "width" : 720
+}

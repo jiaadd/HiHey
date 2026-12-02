@@ -1,0 +1,277 @@
+[
+  {
+    "key": "maya",
+    "path": "/Users/shangbao666/Desktop/pro/HiHey/docs/content/assets/avatar-maya-original.png",
+    "sha256": "a2578892aebfa9deb0978cebb0e6bc38a8e7cd9fc049baba7e976957071c1101",
+    "source": "Original imagegen editorial illustration; fictional character",
+    "use": "avatar",
+    "media_id": "90620314-2195-498e-a65d-60e9560dcf74",
+    "owner_key": "maya",
+    "purpose": "avatar"
+  },
+  {
+    "key": "ava",
+    "path": "/Users/shangbao666/Desktop/pro/HiHey/docs/content/assets/avatar-ava-original.png",
+    "sha256": "cc946f497c24021c7ca3c7c21829ad7db8f7d41f343d2f10e42532532b5f9136",
+    "source": "Original imagegen editorial illustration; fictional character",
+    "use": "avatar",
+    "media_id": "44c9e0fc-3fdf-4216-a53a-e77437b4839d",
+    "owner_key": "maya",
+    "purpose": "avatar"
+  },
+  {
+    "key": "post-weekend",
+    "path": "/Users/shangbao666/Desktop/pro/HiHey/docs/content/assets/post-weekend-original.png",
+    "sha256": "583d60846249a38963e145fc27624ea76746602c7f06c92a6b39a1a7a4f8abf2",
+    "source": "Original imagegen editorial illustration",
+    "use": "post",
+    "media_id": "ed705765-76c0-48ab-9345-77b1bcd7420a",
+    "owner_key": "maya",
+    "purpose": "post"
+  },
+  {
+    "key": "post-evening",
+    "path": "/Users/shangbao666/Desktop/pro/HiHey/docs/content/assets/post-evening-original.png",
+    "sha256": "966c8c576022a078e4be83a6254e2de1fa1c340ef66178804d4ec59dd45f7904",
+    "source": "Original imagegen editorial illustration",
+    "use": "post",
+    "media_id": "247868ec-e82e-468a-90fb-5c347b2d1301",
+    "owner_key": "maya",
+    "purpose": "post"
+  },
+  {
+    "key": "maya-studio",
+    "file": "photo-studio-group-stretch-3822165.jpg",
+    "post_id": "6bf15ae0-10a6-4ab4-b931-de9916e7590b",
+    "author": "maya",
+    "body": "Practising together has its own rhythm. A little space between the mats, an unhurried pace, and room for everyone to begin.",
+    "path": "/private/tmp/hihey-phase15-stock/photo-studio-group-stretch-3822165.jpg",
+    "purpose": "post",
+    "media_id": "527604b0-1d52-4bad-b0a3-db3046f34e74",
+    "owner_key": "maya",
+    "sha256": "25e93ba8a405ccaf58e89dec12c115d9d76e226c679f77b2fb6d6cb282fcbe20"
+  },
+  {
+    "key": "sophie-stillness",
+    "file": "photo-mature-meditation-5992870.jpg",
+    "post_id": "d8596653-aca9-4ca8-ae14-73553b295d84",
+    "author": "sophie",
+    "body": "Stillness belongs in a practice too. A comfortable seat and a few easy breaths can be enough for today.",
+    "path": "/private/tmp/hihey-phase15-stock/photo-mature-meditation-5992870.jpg",
+    "purpose": "post",
+    "media_id": "952eac1b-678a-42db-9dcb-fcbb362acab6",
+    "owner_key": "maya",
+    "sha256": "022895015983a4037c6cf50355f4354aa26b2f3f1f8698c2127fbdc1ea778902"
+  },
+  {
+    "key": "olivia-outdoors",
+    "file": "photo-outdoor-meditation-2908175.jpg",
+    "post_id": "ed60d3a9-b59e-478b-ad96-02c0d7e86c6e",
+    "author": "olivia",
+    "body": "A little shade, fresh air and time away from the screen. This is the mood for a slower start to the day.",
+    "path": "/private/tmp/hihey-phase15-stock/photo-outdoor-meditation-2908175.jpg",
+    "purpose": "post",
+    "media_id": "335921d1-1b6b-4adb-9418-766c4d2e767b",
+    "owner_key": "maya",
+    "sha256": "e2d2bbbe03e0489fa2e52775fc803efecff6588cf153ab956c2625ae4452c2cc"
+  },
+  {
+    "key": "ethan-deskbreak",
+    "file": "photo-man-overhead-stretch-6598990.jpg",
+    "post_id": "45885805-cd9c-421b-86ae-5b536663809b",
+    "author": "ethan",
+    "body": "An idea for desk days: pause, uncurl, and make some room to move. Keep every stretch easy rather than chasing a bigger shape.",
+    "path": "/private/tmp/hihey-phase15-stock/photo-man-overhead-stretch-6598990.jpg",
+    "purpose": "post",
+    "media_id": "b4a33c39-9d6f-4824-be17-84b46dab047e",
+    "owner_key": "maya",
+    "sha256": "e05e1d9032658526b6cdf393389a576b4eabcaecdab2d6f4bca8dc40db41af5d"
+  },
+  {
+    "key": "noah-park",
+    "file": "photo-park-yoga-community-8172912.jpg",
+    "post_id": "568002a3-f611-4d12-8744-82b87dfc8f0c",
+    "author": "noah",
+    "body": "Different people, different poses, the same patch of grass. Outdoor practice feels more welcoming when everyone can move at their own pace.",
+    "path": "/private/tmp/hihey-phase15-stock/photo-park-yoga-community-8172912.jpg",
+    "purpose": "post",
+    "media_id": "d6565c04-9325-455a-80e3-a28a8ddcf47a",
+    "owner_key": "maya",
+    "sha256": "8763343a52021bd6d65016bee72bfce2afef4e54207a06f257a3238d7ce0b3cc"
+  },
+  {
+    "key": "lucas-kitchen",
+    "file": "photo-cooking-together-5427305.jpg",
+    "post_id": "ec32a5c5-fec1-409a-b770-f3766d52ee18",
+    "author": "lucas",
+    "body": "The everyday part of feeling good: something fresh to cook, someone to share the kitchen with, and no rush to the next thing.",
+    "path": "/private/tmp/hihey-phase15-stock/photo-cooking-together-5427305.jpg",
+    "purpose": "post",
+    "media_id": "681d4e72-416a-4e28-a210-36211ddd7dee",
+    "owner_key": "maya",
+    "sha256": "774d005ddb33c3a327a586391ed6e038f7b08427d1043a26286feeb263a6e450"
+  },
+  {
+    "key": "sophie",
+    "file": "avatar-seated-smile-8053964.jpg",
+    "path": "/private/tmp/hihey-phase15-stock/avatar-seated-smile-8053964.jpg",
+    "purpose": "avatar",
+    "media_id": "84b8d93a-1ef9-4d4a-9d41-c43fe186501c",
+    "owner_key": "maya",
+    "sha256": "ba0b8556e5201bf91919b543f4aaa99956beb52ff62754b406e7cb4b135b5890"
+  },
+  {
+    "key": "olivia",
+    "file": "avatar-white-top-33202132.jpg",
+    "path": "/private/tmp/hihey-phase15-stock/avatar-white-top-33202132.jpg",
+    "purpose": "avatar",
+    "media_id": "b6337878-c304-447e-a298-f23ba381736b",
+    "owner_key": "maya",
+    "sha256": "e6338d0d3adb358984a93653d5d50515d09944867dfd555b5b6a5119de9e6cb8"
+  },
+  {
+    "key": "amelia",
+    "file": "avatar-colorful-shirt-39031996.jpg",
+    "path": "/private/tmp/hihey-phase15-stock/avatar-colorful-shirt-39031996.jpg",
+    "purpose": "avatar",
+    "media_id": "a8ee2f76-06cb-4f2a-abde-bed3a61075f2",
+    "owner_key": "maya",
+    "sha256": "e288ee889ed1e06209c85cd6f67bdc1290a8d1b609f958c0a0b160cf1f8f645a"
+  },
+  {
+    "key": "ethan",
+    "file": "avatar-casual-shirt-17737986.jpg",
+    "path": "/private/tmp/hihey-phase15-stock/avatar-casual-shirt-17737986.jpg",
+    "purpose": "avatar",
+    "media_id": "44673144-7ccb-46fd-8665-f4dba50dae22",
+    "owner_key": "maya",
+    "sha256": "bfeae82db72f5de70f316318674ddbf40f8ad24302d30da37993763846ba51d7"
+  },
+  {
+    "key": "lucas",
+    "file": "avatar-checkered-shirt-36435447.jpg",
+    "path": "/private/tmp/hihey-phase15-stock/avatar-checkered-shirt-36435447.jpg",
+    "purpose": "avatar",
+    "media_id": "e40fb5b2-4bf4-4f33-8077-077d497e1d4c",
+    "owner_key": "maya",
+    "sha256": "a0fa38dc92b92c08d87691197f00af986df6f14e907ab9d5ec32edd1a1f8d62b"
+  },
+  {
+    "key": "noah",
+    "file": "avatar-plant-room-7651981.jpg",
+    "path": "/private/tmp/hihey-phase15-stock/avatar-plant-room-7651981.jpg",
+    "purpose": "avatar",
+    "media_id": "d66d12a0-cf58-4917-9463-f7f80227f62a",
+    "owner_key": "maya",
+    "sha256": "bf687af4b6df27c542ed04137c7a85820aa4cfb8e43f1c3a1767bc2da60f2c95"
+  },
+  {
+    "key": "maya",
+    "path": "/private/tmp/hihey-phase14-stock/photo-16143600-1200.jpg",
+    "purpose": "profile_cover",
+    "media_id": "d82fa581-722d-4b1b-b95e-1190cf8a883c",
+    "owner_key": "maya",
+    "sha256": "4ac50c3f70c6cf699323380bcb03d01cbf9d24e6bc1be085fd6051b3210f5d73"
+  },
+  {
+    "key": "sophie",
+    "path": "/private/tmp/hihey-phase14-stock/photo-4793328-1200.jpg",
+    "purpose": "profile_cover",
+    "media_id": "ecca82ea-d32d-4d31-bf6f-7fda36d06933",
+    "owner_key": "maya",
+    "sha256": "9838b8b2f4b3b5ca009ec0455b7d34c64918729fd19fc69aa8bfeab29f43706b"
+  },
+  {
+    "key": "ava",
+    "path": "/private/tmp/hihey-phase15-stock/photo-evening-journal-33359322.jpg",
+    "purpose": "profile_cover",
+    "media_id": "9f73af3d-a8a2-4868-bea3-99ed8aeba0f4",
+    "owner_key": "maya",
+    "sha256": "9acddda4bf405c834be217fecf38be940804329abf13621f8722d5e06ff914d8"
+  },
+  {
+    "key": "lucas",
+    "path": "/private/tmp/hihey-phase14-stock/photo-7175569-1200.jpg",
+    "purpose": "profile_cover",
+    "media_id": "9910a0e2-73ba-4e6d-817d-cbce49e21b32",
+    "owner_key": "maya",
+    "sha256": "7b0a110aed3a2a83eddbc6f39a8d15db976059274c504abe1feca7014cf51b46"
+  },
+  {
+    "key": "olivia",
+    "path": "/private/tmp/hihey-phase14-stock/photo-1777813-1200.jpg",
+    "purpose": "profile_cover",
+    "media_id": "8ed9b484-d6bc-4ac9-8f81-1ae188bbcc5c",
+    "owner_key": "maya",
+    "sha256": "653712d10c3208450451718e610e48cfb323c5d77303f4fa8dc0462394ef551f"
+  },
+  {
+    "key": "ethan",
+    "path": "/private/tmp/hihey-phase14-stock/photo-13721957-1200.jpg",
+    "purpose": "profile_cover",
+    "media_id": "f6fdbca7-60f4-49dc-8c21-108e1162fb2d",
+    "owner_key": "maya",
+    "sha256": "97b3f0bc7b5038e4cd0f3274e94889ca79a7f0671c3786f7e9f0205b4abc3a56"
+  },
+  {
+    "key": "amelia",
+    "path": "/private/tmp/hihey-phase15-stock/photo-quiet-breathing-8032834.jpg",
+    "purpose": "profile_cover",
+    "media_id": "355199e2-741d-41ce-9671-bd3f91419580",
+    "owner_key": "maya",
+    "sha256": "af5912f491dce4bef8b90a430bc7279b888af1f81c77418cb5b8ebede0b5ff95"
+  },
+  {
+    "key": "noah",
+    "path": "/private/tmp/hihey-phase15-stock/photo-man-meditation-36764412.jpg",
+    "purpose": "profile_cover",
+    "media_id": "be55dfa6-4c77-4a8e-8bba-7b3416a0b00d",
+    "owner_key": "maya",
+    "sha256": "0681bf1e66dab7d2dbad8c4a0e41026fd145511f150d6e8c4a77268754f12e1b"
+  },
+  {
+    "key": "sophie-class",
+    "author": "sophie",
+    "post_id": "52c92880-1b2a-4b7d-9464-297025350a9d",
+    "file": "video-studio-warrior-class-8480550.mp4",
+    "cover": "cover-video-studio-warrior-class-8480550.jpg",
+    "body": "A room full of different starting points. Steady feet, patient practice and no need to match the person beside you.",
+    "path": "/private/tmp/hihey-phase15-stock/video-studio-warrior-class-8480550.mp4",
+    "purpose": "video",
+    "media_id": "96d75c42-1ab4-4d97-9d66-270d48112b8c",
+    "thumbnail_media_id": "4c8376b2-61c9-45c5-8954-1da90d3edb47",
+    "thumbnail_sha256": "38a477c30b28fb9a28d3c2dc1258e57682c92571545490d82f2a04e27f26115c",
+    "owner_key": "sophie",
+    "sha256": "ca6a622a28f67b1be387e3fd80c59dc4f854f5d8915181645bc80617d158e2c6"
+  },
+  {
+    "key": "olivia-balance",
+    "author": "olivia",
+    "post_id": "ef1ae1ed-71cd-41f5-8e57-5995042480ed",
+    "file": "video-lakeside-yoga-4712075.mp4",
+    "cover": "cover-video-lakeside-yoga-4712075.jpg",
+    "body": "Advanced balance inspiration by the water. This shoulder-stand sequence is not a beginner tutorial; build the foundations with a qualified teacher.",
+    "path": "/private/tmp/hihey-phase15-stock/video-lakeside-yoga-4712075.mp4",
+    "purpose": "video",
+    "media_id": "1bada141-1a68-4013-98d0-34a4421a79d0",
+    "thumbnail_media_id": "a13ce861-814c-41b2-a15d-41203bcead98",
+    "thumbnail_sha256": "f639e2b7ba00ff127d5d15b7c865b13202fbf192fc49e590b1048a82cea674b5",
+    "owner_key": "olivia",
+    "sha256": "741c3a71dd1f783f5286b4655fa09a408d42f47050f6ad0d1db6c822f1abb80f"
+  },
+  {
+    "key": "ethan-shoulders",
+    "author": "ethan",
+    "post_id": "8f410f42-6f75-48cd-acaa-e756bc8a6a4f",
+    "file": "video-home-yoga-29049497.mp4",
+    "cover": "cover-video-home-yoga-29049497.jpg",
+    "body": "A tiny pause for the shoulders between everyday tasks. Gentle movement at home does not need a big setup.",
+    "path": "/private/tmp/hihey-phase15-stock/video-home-yoga-29049497.mp4",
+    "purpose": "video",
+    "media_id": "96e1bc2f-21a3-457e-94eb-1f69c0519ccf",
+    "thumbnail_media_id": "a1567c32-d78f-428d-b8fa-61ec898270d7",
+    "thumbnail_sha256": "25867c27c97e49180bc5d631a84377156179e5a311436a89b784d583b868c74a",
+    "owner_key": "ethan",
+    "sha256": "675818182320dfef9508edad70d63e6850b3458b4652e57984f10240a8c6664a"
+  }
+]

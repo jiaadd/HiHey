@@ -1,0 +1,20 @@
+[
+  {
+    "report_id": "2964800b-76bc-49ab-8d77-2af3575fe791",
+    "target_type": "comment",
+    "target_id": "ca768935-c691-4e4d-809c-27ad9664de6c",
+    "exactTarget": true,
+    "closed": true,
+    "attachments": 0,
+    "lockedCourse": false
+  },
+  {
+    "report_id": "de7c6249-e963-4570-9074-bd628bfe059b",
+    "target_type": "course",
+    "target_id": "f9518b2c-35bb-4533-8369-7cd8bf684261",
+    "exactTarget": true,
+    "closed": true,
+    "attachments": 2,
+    "lockedCourse": true
+  }
+]

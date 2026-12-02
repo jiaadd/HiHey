@@ -1,0 +1,45 @@
+{
+  "sessions": [
+    {
+      "account": "maya",
+      "status": 200,
+      "revoked": true
+    },
+    {
+      "account": "sophie",
+      "status": 200,
+      "revoked": true
+    },
+    {
+      "account": "ava",
+      "status": 200,
+      "revoked": true
+    },
+    {
+      "account": "olivia",
+      "status": 200,
+      "revoked": true
+    },
+    {
+      "account": "ethan",
+      "status": 200,
+      "revoked": true
+    },
+    {
+      "account": "amelia",
+      "status": 200,
+      "revoked": true
+    },
+    {
+      "account": "noah",
+      "status": 200,
+      "revoked": true
+    }
+  ],
+  "privacy": {
+    "status": 200,
+    "cacheControl": "no-store",
+    "contact": "hihey@yhxy.com",
+    "safetyFollowup": true
+  }
+}

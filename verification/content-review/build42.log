@@ -1,0 +1,388 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project HiHey.xcodeproj -scheme HiHey -configuration Debug -destination "platform=iOS Simulator,id=BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891" -derivedDataPath /private/tmp/HiHey-UI-Preview-DerivedData CODE_SIGNING_ALLOWED=YES CODE_SIGN_IDENTITY=- CURRENT_PROJECT_VERSION=42 build
+
+Build settings from command line:
+    CODE_SIGN_IDENTITY = -
+    CODE_SIGNING_ALLOWED = YES
+    CURRENT_PROJECT_VERSION = 42
+
+note: Using codesigning identity override: -
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'HiHey' in project 'HiHey' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/ibtool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/shangbao666/Desktop/pro/HiHey/HiHey/Resources/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 0e694a70ee38cbb3849a5a76d3f0f737
+Build description path: /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/XCBuildData/0e694a70ee38cbb3849a5a76d3f0f737.xcbuilddata
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk /tmp/HiHey-UI-Preview-DerivedData/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache
+    cd /Users/shangbao666/Desktop/pro/HiHey/HiHey.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -o /tmp/HiHey-UI-Preview-DerivedData/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache
+
+ProcessProductPackaging /Users/shangbao666/Desktop/pro/HiHey/HiHey/Resources/HiHey.entitlements /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey.app-Simulated.xcent (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "JPTS6M4T5B.com.hihey.yogacommunity";
+    "com.apple.developer.applesignin" =     (
+        Default
+    );
+}
+    
+    builtin-productPackagingUtility /Users/shangbao666/Desktop/pro/HiHey/HiHey/Resources/HiHey.entitlements -entitlements -format xml -o /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey.app-Simulated.xcent
+
+ProcessProductPackaging /Users/shangbao666/Desktop/pro/HiHey/HiHey/Resources/HiHey.entitlements /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey.app.xcent (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    
+    Entitlements:
+    
+    {
+}
+    
+    builtin-productPackagingUtility /Users/shangbao666/Desktop/pro/HiHey/HiHey/Resources/HiHey.entitlements -entitlements -format xml -o /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey.app.xcent
+
+ProcessProductPackagingDER /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey.app.xcent /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey.app.xcent.der (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    /usr/bin/derq query -f xml -i /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey.app.xcent -o /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey.app.xcent.der --raw
+
+ProcessProductPackagingDER /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey.app-Simulated.xcent /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey.app-Simulated.xcent.der (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    /usr/bin/derq query -f xml -i /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey.app-Simulated.xcent -o /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey.app-Simulated.xcent.der --raw
+
+SwiftDriver HiHey normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name HiHey -Onone -enforce-exclusivity\=checked @/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey.SwiftFileList -DDEBUG -DDEBUG -strict-concurrency\=targeted -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /tmp/HiHey-UI-Preview-DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/HiHey-UI-Preview-DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator -F /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/HiHey-UI-Preview-DerivedData/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache -output-file-map /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/HiHey-UI-Preview-DerivedData/ModuleCache.noindex -sdk-module-cache-path /tmp/HiHey-UI-Preview-DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/HiHey-UI-Preview-DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey-generated-files.hmap -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey-own-target-headers.hmap -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey-project-headers.hmap -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/DerivedSources/x86_64 -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey-Swift.h -working-directory /Users/shangbao666/Desktop/pro/HiHey -experimental-emit-module-separately -disable-cmo
+
+ProcessInfoPlistFile /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/Info.plist /Users/shangbao666/Desktop/pro/HiHey/HiHey/Resources/Info.plist (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    builtin-infoPlistUtility /Users/shangbao666/Desktop/pro/HiHey/HiHey/Resources/Info.plist -producttype com.apple.product-type.application -genpkginfo /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/LaunchScreen-SBPartialInfo.plist -additionalcontentfile /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/assetcatalog_generated_info.plist -o /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/Info.plist
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ HiHey (in target 'HiHey' from project 'HiHey')
+
+EmitSwiftModule normal x86_64 (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Chat/ChatViewController.swift:8:129: warning: conformance of 'ChatViewController' to protocol 'AVAudioRecorderDelegate' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class ChatViewController: BaseViewController, UITableViewDataSource, UITableViewDelegate, PHPickerViewControllerDelegate, AVAudioRecorderDelegate, UITextViewDelegate {
+                                                                                                                                ^
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Chat/ChatViewController.swift:8:129: note: isolate this conformance to the main actor with '@MainActor'
+final class ChatViewController: BaseViewController, UITableViewDataSource, UITableViewDelegate, PHPickerViewControllerDelegate, AVAudioRecorderDelegate, UITextViewDelegate {
+                                                                                                                                ^
+                                                                                                                                @MainActor 
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Chat/ChatViewController.swift:8:13: note: mark all declarations used in the conformance 'nonisolated'
+final class ChatViewController: BaseViewController, UITableViewDataSource, UITableViewDelegate, PHPickerViewControllerDelegate, AVAudioRecorderDelegate, UITextViewDelegate {
+            ^
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Chat/ChatViewController.swift:8:129: note: turn data races into runtime errors with '@preconcurrency'
+final class ChatViewController: BaseViewController, UITableViewDataSource, UITableViewDelegate, PHPickerViewControllerDelegate, AVAudioRecorderDelegate, UITextViewDelegate {
+                                                                                                                                ^
+                                                                                                                                @preconcurrency 
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Chat/ChatViewController.swift:505:10: note: main actor-isolated instance method 'audioRecorderDidFinishRecording(_:successfully:)' cannot satisfy nonisolated requirement
+    func audioRecorderDidFinishRecording(_ recorder: AVAudioRecorder, successfully flag: Bool) {
+         ^
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Wallet/PurchaseCoordinator.swift:7:44: warning: conformance of 'PurchaseCoordinator' to protocol 'SKPaymentTransactionObserver' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class PurchaseCoordinator: NSObject, SKPaymentTransactionObserver, SKProductsRequestDelegate, SKRequestDelegate {
+                                           ^
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Wallet/PurchaseCoordinator.swift:7:44: note: isolate this conformance to the main actor with '@MainActor'
+final class PurchaseCoordinator: NSObject, SKPaymentTransactionObserver, SKProductsRequestDelegate, SKRequestDelegate {
+                                           ^
+                                           @MainActor 
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Wallet/PurchaseCoordinator.swift:7:13: note: mark all declarations used in the conformance 'nonisolated'
+final class PurchaseCoordinator: NSObject, SKPaymentTransactionObserver, SKProductsRequestDelegate, SKRequestDelegate {
+            ^
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Wallet/PurchaseCoordinator.swift:7:44: note: turn data races into runtime errors with '@preconcurrency'
+final class PurchaseCoordinator: NSObject, SKPaymentTransactionObserver, SKProductsRequestDelegate, SKRequestDelegate {
+                                           ^
+                                           @preconcurrency 
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Wallet/PurchaseCoordinator.swift:119:10: note: main actor-isolated instance method 'paymentQueue(_:updatedTransactions:)' cannot satisfy nonisolated requirement
+    func paymentQueue(_ queue: SKPaymentQueue, updatedTransactions transactions: [SKPaymentTransaction]) {
+         ^
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Wallet/PurchaseCoordinator.swift:145:10: note: main actor-isolated instance method 'paymentQueue(_:removedTransactions:)' cannot satisfy nonisolated requirement
+    func paymentQueue(_ queue: SKPaymentQueue, removedTransactions transactions: [SKPaymentTransaction]) {
+         ^
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Wallet/PurchaseCoordinator.swift:7:74: warning: conformance of 'PurchaseCoordinator' to protocol 'SKProductsRequestDelegate' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class PurchaseCoordinator: NSObject, SKPaymentTransactionObserver, SKProductsRequestDelegate, SKRequestDelegate {
+                                                                         ^
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Wallet/PurchaseCoordinator.swift:7:74: note: isolate this conformance to the main actor with '@MainActor'
+final class PurchaseCoordinator: NSObject, SKPaymentTransactionObserver, SKProductsRequestDelegate, SKRequestDelegate {
+                                                                         ^
+                                                                         @MainActor 
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Wallet/PurchaseCoordinator.swift:7:13: note: mark all declarations used in the conformance 'nonisolated'
+final class PurchaseCoordinator: NSObject, SKPaymentTransactionObserver, SKProductsRequestDelegate, SKRequestDelegate {
+            ^
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Wallet/PurchaseCoordinator.swift:7:74: note: turn data races into runtime errors with '@preconcurrency'
+final class PurchaseCoordinator: NSObject, SKPaymentTransactionObserver, SKProductsRequestDelegate, SKRequestDelegate {
+                                                                         ^
+                                                                         @preconcurrency 
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Wallet/PurchaseCoordinator.swift:287:10: note: main actor-isolated instance method 'productsRequest(_:didReceive:)' cannot satisfy nonisolated requirement
+    func productsRequest(_ request: SKProductsRequest, didReceive response: SKProductsResponse) {
+         ^
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Wallet/PurchaseCoordinator.swift:7:101: warning: conformance of 'PurchaseCoordinator' to protocol 'SKRequestDelegate' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class PurchaseCoordinator: NSObject, SKPaymentTransactionObserver, SKProductsRequestDelegate, SKRequestDelegate {
+                                                                                                    ^
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Wallet/PurchaseCoordinator.swift:7:101: note: isolate this conformance to the main actor with '@MainActor'
+final class PurchaseCoordinator: NSObject, SKPaymentTransactionObserver, SKProductsRequestDelegate, SKRequestDelegate {
+                                                                                                    ^
+                                                                                                    @MainActor 
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Wallet/PurchaseCoordinator.swift:7:13: note: mark all declarations used in the conformance 'nonisolated'
+final class PurchaseCoordinator: NSObject, SKPaymentTransactionObserver, SKProductsRequestDelegate, SKRequestDelegate {
+            ^
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Wallet/PurchaseCoordinator.swift:7:101: note: turn data races into runtime errors with '@preconcurrency'
+final class PurchaseCoordinator: NSObject, SKPaymentTransactionObserver, SKProductsRequestDelegate, SKRequestDelegate {
+                                                                                                    ^
+                                                                                                    @preconcurrency 
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Wallet/PurchaseCoordinator.swift:295:10: note: main actor-isolated instance method 'requestDidFinish' cannot satisfy nonisolated requirement
+    func requestDidFinish(_ request: SKRequest) {
+         ^
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Wallet/PurchaseCoordinator.swift:298:10: note: main actor-isolated instance method 'request(_:didFailWithError:)' cannot satisfy nonisolated requirement
+    func request(_ request: SKRequest, didFailWithError error: Error) {
+         ^
+
+SwiftCompile normal x86_64 Compiling\ CourseViewControllers.swift /Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Community/CourseViewControllers.swift (in target 'HiHey' from project 'HiHey')
+SwiftCompile normal x86_64 /Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Community/CourseViewControllers.swift (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Community/CourseViewControllers.swift:340:60: warning: main actor-isolated property 'player' can not be referenced from a nonisolated context
+        if let observer = timeObserver { playerController?.player?.removeTimeObserver(observer) }
+                                                           ^
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPlayerViewController.h:57:51: note: property declared here
+@property (nonatomic, strong, nullable) AVPlayer *player;
+                                                  ^
+
+SwiftCompile normal x86_64 Compiling\ PublishViewController.swift /Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Community/PublishViewController.swift (in target 'HiHey' from project 'HiHey')
+SwiftCompile normal x86_64 /Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Community/PublishViewController.swift (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Community/PublishViewController.swift:561:20: warning: capture of 'exporter' with non-Sendable type 'AVAssetExportSession' in a '@Sendable' closure
+                if exporter.status == .completed { continuation.resume() }
+                   ^
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetExportSession.h:159:12: note: class 'AVAssetExportSession' does not conform to the 'Sendable' protocol
+@interface AVAssetExportSession : NSObject
+           ^
+
+SwiftCompile normal x86_64 Compiling\ PostDetailViewControllers.swift /Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Community/PostDetailViewControllers.swift (in target 'HiHey' from project 'HiHey')
+
+SwiftCompile normal x86_64 /Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Community/PostDetailViewControllers.swift (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for HiHey (in target 'HiHey' from project 'HiHey')
+
+SwiftDriver\ Compilation\ Requirements HiHey normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name HiHey -Onone -enforce-exclusivity\=checked @/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey.SwiftFileList -DDEBUG -DDEBUG -strict-concurrency\=targeted -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /tmp/HiHey-UI-Preview-DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/HiHey-UI-Preview-DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator -F /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/HiHey-UI-Preview-DerivedData/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache -output-file-map /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/HiHey-UI-Preview-DerivedData/ModuleCache.noindex -sdk-module-cache-path /tmp/HiHey-UI-Preview-DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/HiHey-UI-Preview-DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey-generated-files.hmap -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey-own-target-headers.hmap -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey-project-headers.hmap -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/DerivedSources/x86_64 -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey-Swift.h -working-directory /Users/shangbao666/Desktop/pro/HiHey -experimental-emit-module-separately -disable-cmo
+
+Copy /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey.swiftsourceinfo (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey.swiftsourceinfo /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+Copy /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey.swiftmodule (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey.swiftmodule /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.swiftmodule/x86_64-apple-ios-simulator.abi.json /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey.abi.json (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey.abi.json /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+SwiftDriverJobDiscovery normal x86_64 Compiling CourseViewControllers.swift (in target 'HiHey' from project 'HiHey')
+
+SwiftCompile normal x86_64 Compiling\ FeedViewControllers.swift /Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Community/FeedViewControllers.swift (in target 'HiHey' from project 'HiHey')
+SwiftCompile normal x86_64 /Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Community/FeedViewControllers.swift (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+
+SwiftDriverJobDiscovery normal x86_64 Compiling PostDetailViewControllers.swift (in target 'HiHey' from project 'HiHey')
+
+SwiftCompile normal x86_64 Compiling\ AppCoordinator.swift /Users/shangbao666/Desktop/pro/HiHey/HiHey/App/AppCoordinator.swift (in target 'HiHey' from project 'HiHey')
+SwiftCompile normal x86_64 /Users/shangbao666/Desktop/pro/HiHey/HiHey/App/AppCoordinator.swift (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+
+SwiftCompile normal x86_64 Compiling\ ProfileViewControllers.swift /Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Community/ProfileViewControllers.swift (in target 'HiHey' from project 'HiHey')
+SwiftCompile normal x86_64 /Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Community/ProfileViewControllers.swift (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+
+SwiftCompile normal x86_64 Compiling\ ChatViewController.swift /Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Chat/ChatViewController.swift (in target 'HiHey' from project 'HiHey')
+SwiftCompile normal x86_64 /Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Chat/ChatViewController.swift (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Chat/ChatViewController.swift:8:129: warning: conformance of 'ChatViewController' to protocol 'AVAudioRecorderDelegate' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class ChatViewController: BaseViewController, UITableViewDataSource, UITableViewDelegate, PHPickerViewControllerDelegate, AVAudioRecorderDelegate, UITextViewDelegate {
+                                                                                                                                ^
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Chat/ChatViewController.swift:8:129: note: isolate this conformance to the main actor with '@MainActor'
+final class ChatViewController: BaseViewController, UITableViewDataSource, UITableViewDelegate, PHPickerViewControllerDelegate, AVAudioRecorderDelegate, UITextViewDelegate {
+                                                                                                                                ^
+                                                                                                                                @MainActor 
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Chat/ChatViewController.swift:8:13: note: mark all declarations used in the conformance 'nonisolated'
+final class ChatViewController: BaseViewController, UITableViewDataSource, UITableViewDelegate, PHPickerViewControllerDelegate, AVAudioRecorderDelegate, UITextViewDelegate {
+            ^
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Chat/ChatViewController.swift:8:129: note: turn data races into runtime errors with '@preconcurrency'
+final class ChatViewController: BaseViewController, UITableViewDataSource, UITableViewDelegate, PHPickerViewControllerDelegate, AVAudioRecorderDelegate, UITextViewDelegate {
+                                                                                                                                ^
+                                                                                                                                @preconcurrency 
+/Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Chat/ChatViewController.swift:505:10: note: main actor-isolated instance method 'audioRecorderDidFinishRecording(_:successfully:)' cannot satisfy nonisolated requirement
+    func audioRecorderDidFinishRecording(_ recorder: AVAudioRecorder, successfully flag: Bool) {
+         ^
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+
+SwiftCompile normal x86_64 Compiling\ CommunityComponents.swift /Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Community/CommunityComponents.swift (in target 'HiHey' from project 'HiHey')
+
+SwiftCompile normal x86_64 /Users/shangbao666/Desktop/pro/HiHey/HiHey/Features/Community/CommunityComponents.swift (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+
+SwiftDriverJobDiscovery normal x86_64 Compiling PublishViewController.swift (in target 'HiHey' from project 'HiHey')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling FeedViewControllers.swift (in target 'HiHey' from project 'HiHey')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling AppCoordinator.swift (in target 'HiHey' from project 'HiHey')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling CommunityComponents.swift (in target 'HiHey' from project 'HiHey')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling ProfileViewControllers.swift (in target 'HiHey' from project 'HiHey')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling ChatViewController.swift (in target 'HiHey' from project 'HiHey')
+
+SwiftDriver\ Compilation HiHey normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name HiHey -Onone -enforce-exclusivity\=checked @/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey.SwiftFileList -DDEBUG -DDEBUG -strict-concurrency\=targeted -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /tmp/HiHey-UI-Preview-DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/HiHey-UI-Preview-DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator -F /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/HiHey-UI-Preview-DerivedData/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache -output-file-map /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/HiHey-UI-Preview-DerivedData/ModuleCache.noindex -sdk-module-cache-path /tmp/HiHey-UI-Preview-DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/HiHey-UI-Preview-DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey-generated-files.hmap -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey-own-target-headers.hmap -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey-project-headers.hmap -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/DerivedSources/x86_64 -Xcc -I/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey-Swift.h -working-directory /Users/shangbao666/Desktop/pro/HiHey -experimental-emit-module-separately -disable-cmo
+
+Ld /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/HiHey.debug.dylib normal (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -O0 -L/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator -F/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator -filelist /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey.LinkFileList -install_name @rpath/HiHey.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey.swiftmodule @/tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -framework Foundation -Xlinker -no_adhoc_codesign -o /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/HiHey.debug.dylib
+
+ConstructStubExecutorLinkFileList /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey-ExecutorLinkFileList-normal-x86_64.txt (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    construct-stub-executor-link-file-list /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/HiHey.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'HiHey' from project 'HiHey')
+
+Ld /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/HiHey normal (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -O0 -L/tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator -F/tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey-ExecutorLinkFileList-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey.app-Simulated.xcent.der /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/HiHey.debug.dylib -Xlinker -no_adhoc_codesign -o /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/HiHey
+
+CopySwiftLibs /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/HiHey.debug.dylib --scan-folder /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/Frameworks --scan-folder /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/PlugIns --scan-folder /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/SystemExtensions --scan-folder /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/Extensions --scan-folder /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/Foundation.framework --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name HiHey --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk --xcode-version 17A400 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.hihey.yogacommunity --output /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app --target-triple x86_64-apple-ios16.0-simulator --binary-file /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/HiHey --dependency-file /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey_dependency_info.dat --stringsdata-file /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey.SwiftFileList --metadata-file-list /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey.DependencyMetadataFileList --static-metadata-file-list /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/Objects-normal/x86_64/HiHey.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-01 17:53:09.278 appintentsmetadataprocessor[79158:1438612] Starting appintentsmetadataprocessor export
+2026-12-01 17:53:09.281 appintentsmetadataprocessor[79158:1438612] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/Info.plist --temp-dir-path /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/ssu --bundle-id com.hihey.yogacommunity --product-path /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app --extracted-metadata-path /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/Metadata.appintents --metadata-file-list /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey.DependencyMetadataFileList --archive-ssu-assets
+2026-12-01 17:53:09.316 appintentsnltrainingprocessor[79159:1438624] Parsing options for appintentsnltrainingprocessor
+2026-12-01 17:53:09.317 appintentsnltrainingprocessor[79159:1438624] No AppShortcuts found - Skipping.
+
+CodeSign /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/HiHey.debug.dylib (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/HiHey.debug.dylib
+
+CodeSign /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/__preview.dylib (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/__preview.dylib
+/tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app/__preview.dylib: replacing existing signature
+
+CodeSign /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --entitlements /tmp/HiHey-UI-Preview-DerivedData/Build/Intermediates.noindex/HiHey.build/Debug-iphonesimulator/HiHey.build/HiHey.app.xcent --timestamp\=none --generate-entitlement-der /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app
+
+Validate /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app (in target 'HiHey' from project 'HiHey')
+    cd /Users/shangbao666/Desktop/pro/HiHey
+    builtin-validationUtility /tmp/HiHey-UI-Preview-DerivedData/Build/Products/Debug-iphonesimulator/HiHey.app -shallow-bundle -infoplist-subpath Info.plist
+
+** BUILD SUCCEEDED **
+

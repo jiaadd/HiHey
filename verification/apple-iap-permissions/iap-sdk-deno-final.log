@@ -1,0 +1,14 @@
+$ /tmp/hihey-deno-2.9.6 test --config supabase/functions/app-api/deno.json supabase/tests/apple-iap-sdk.test.ts
+Check supabase/tests/apple-iap-sdk.test.ts
+------- pre-test output -------
+(node:50721) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+----- pre-test output end -----
+running 3 tests from ./supabase/tests/apple-iap-sdk.test.ts
+official SDK validates its public synthetic chain with Deno X509 primitives ... ok (6ms)
+production verifier roots reject the SDK synthetic chain before trusting a JWS ... ok (5ms)
+actual SDK signs the fixed API request and the adapter rejects an untrusted response JWS ... ok (71ms)
+
+ok | 3 passed | 0 failed (92ms)
+
+
+Exit code: 0

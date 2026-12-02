@@ -1,0 +1,63 @@
+{
+  "method": "Observed native Simulator UI, not XCTest automation",
+  "checks": [
+    {
+      "build": 43,
+      "name": "Home avatar → own profile → Home",
+      "pass": true
+    },
+    {
+      "build": 43,
+      "name": "Profile Back available during loading",
+      "pass": true,
+      "evidence": "AX ID profile.back observed before profile data"
+    },
+    {
+      "build": 43,
+      "name": "Own profile → Settings → own profile → Home",
+      "pass": true
+    },
+    {
+      "build": 43,
+      "name": "Dynamic → Noah profile → Dynamic",
+      "pass": true
+    },
+    {
+      "build": 43,
+      "name": "Me root keeps tabs without Back; tab Home works",
+      "pass": true
+    },
+    {
+      "build": 43,
+      "name": "Course Report class → types → close → course → Home",
+      "pass": true,
+      "guiSubmitted": false
+    },
+    {
+      "build": 43,
+      "name": "Peer comment options → Report comment → types → close",
+      "pass": true,
+      "guiSubmitted": false
+    },
+    {
+      "build": 43,
+      "name": "Comments → Dynamic → Home",
+      "pass": true
+    },
+    {
+      "build": 44,
+      "name": "Home avatar reload after expired signed URL",
+      "pass": true,
+      "awaySeconds": 81,
+      "signedURLSeconds": 60,
+      "evidence": "screenshots/home-final.png"
+    }
+  ],
+  "unverified": [
+    "injected network error",
+    "scroll gesture-specific behavior",
+    "physical device",
+    "Release archive",
+    "complete prototype pixel fidelity"
+  ]
+}

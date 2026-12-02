@@ -1,0 +1,27 @@
+{
+  "build": 44,
+  "sourceFiles": 102,
+  "sourceDrift": [],
+  "builtFiles": {
+    "AppIcon60x60@2x.png": "1b14d7201a1b218b56f11a74e3719e42a5c4784f6e3e99fdb7eee69446d8337d",
+    "AppIcon76x76@2x~ipad.png": "689763b94c769037c6bea6b36fac72c1d931536f37945616e16b7ec81354e14d",
+    "Assets.car": "9117d4f91f72cdc7adc815226b9804780810a5abe26bdf71ab215f07037ae869",
+    "HiHey": "4c8d7e32de4f67af52eb737cd8719f9c410bb8d7a6572b6347abd1a2dde8c30c",
+    "HiHey.debug.dylib": "a8be1c8a8f14ee0a7c9a51e84a224a9dd09bf00bcea0e58881e2ad16f1427d2a",
+    "Info.plist": "1d58d75af3764fc0860ea24f674772e212ded6ad2e2e683b181a8feeea89fb43",
+    "LaunchScreen.storyboardc/Info.plist": "80222f2959338ca0943b2406501cd4f3a2d2a548a05a92caad966bcf41c2b915",
+    "LaunchScreen.storyboardc/UIViewController-launch.nib": "a3d0adb0e9254f9a071419b8302a4ec227d586c3971b0cde4a8ebc47068032ea",
+    "LaunchScreen.storyboardc/launch-view-root.nib": "7f2dff7226096aab6a0879b83bc8204f50e6cce29c41735aec3d9edba944c84a",
+    "Lemon-Regular.ttf": "6a3973a9ea7c05e6041969d0a5e8f2b04db3b2ccd5e5bc98bc7ff52c0940ce2f",
+    "Lobster-Regular.ttf": "d6568e697fd50cedc0be04d8aae4127fe95add607e7bff954ca88604be80c205",
+    "Merienda-Bold.ttf": "1b5e753d7ee783501d524739f14934691a5d80e7d1d8c375e15a55c4c88df5d5",
+    "OFL-Lemon.txt": "e317ef2e8f152eea3bd96bfad4868cc406625cc4336087fd645e10a5f2b859f3",
+    "OFL-Lobster.txt": "88aece7d90f2bb7049719f11619a560af22af3451af141f12aa4f46bb157a99b",
+    "OFL-Merienda.txt": "61470db03bfdf0616932a086346acf8eddaddbdffbac9c468f0d88ac72ccb151",
+    "PkgInfo": "82502191c9484b04d685374f9879a0066069c49b8acae7a04b01d38d07e8eca0",
+    "PrivacyInfo.xcprivacy": "bcf8d01491d334015db57679486d932c4b280e7e96e9ad86f200e09cb4180ee6",
+    "_CodeSignature/CodeResources": "6252332a0276dfd43fb35fe4c2761e6d194934ca36e893caf2a37c7019387f76",
+    "__preview.dylib": "f9aae3d156e81dab625781f9ae6cafd4ff27da091fbb553eebf0373313175005"
+  },
+  "installedMatches": true
+}

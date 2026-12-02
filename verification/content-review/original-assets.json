@@ -1,0 +1,42 @@
+[
+  {
+    "key": "maya",
+    "path": "/Users/shangbao666/Desktop/pro/HiHey/docs/content/assets/avatar-maya-original.png",
+    "sha256": "a2578892aebfa9deb0978cebb0e6bc38a8e7cd9fc049baba7e976957071c1101",
+    "source": "Original imagegen editorial illustration; fictional character",
+    "use": "avatar",
+    "media_id": "90620314-2195-498e-a65d-60e9560dcf74",
+    "owner_key": "maya",
+    "purpose": "avatar"
+  },
+  {
+    "key": "ava",
+    "path": "/Users/shangbao666/Desktop/pro/HiHey/docs/content/assets/avatar-ava-original.png",
+    "sha256": "cc946f497c24021c7ca3c7c21829ad7db8f7d41f343d2f10e42532532b5f9136",
+    "source": "Original imagegen editorial illustration; fictional character",
+    "use": "avatar",
+    "media_id": "44c9e0fc-3fdf-4216-a53a-e77437b4839d",
+    "owner_key": "maya",
+    "purpose": "avatar"
+  },
+  {
+    "key": "post-weekend",
+    "path": "/Users/shangbao666/Desktop/pro/HiHey/docs/content/assets/post-weekend-original.png",
+    "sha256": "583d60846249a38963e145fc27624ea76746602c7f06c92a6b39a1a7a4f8abf2",
+    "source": "Original imagegen editorial illustration",
+    "use": "post",
+    "media_id": "ed705765-76c0-48ab-9345-77b1bcd7420a",
+    "owner_key": "maya",
+    "purpose": "post"
+  },
+  {
+    "key": "post-evening",
+    "path": "/Users/shangbao666/Desktop/pro/HiHey/docs/content/assets/post-evening-original.png",
+    "sha256": "966c8c576022a078e4be83a6254e2de1fa1c340ef66178804d4ec59dd45f7904",
+    "source": "Original imagegen editorial illustration",
+    "use": "post",
+    "media_id": "247868ec-e82e-468a-90fb-5c347b2d1301",
+    "owner_key": "maya",
+    "purpose": "post"
+  }
+]

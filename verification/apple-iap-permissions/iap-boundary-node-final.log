@@ -1,0 +1,29 @@
+$ /Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node --experimental-transform-types --test supabase/tests/iap.test.mjs
+(node:50720) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ readiness requires direct Apple credentials, a valid P-256 private key and matching ledger (20.212512ms)
+✔ production requires the real Apple app ID and never uses the platform app ID implicitly (1.66434ms)
+✔ configuration rejects invalid key IDs, issuers, environments, bundles and timeout limits (2.289408ms)
+✔ SDK import or constructor failure keeps readiness false and cannot return verified facts (1.992561ms)
+✔ SK1 uses the exact configured Apple API and SDK-generated authorization, not a provider or receipt post (35.562336ms)
+✔ every Apple response passes official signed-data verification before any trusted facts are emitted (1.886463ms)
+✔ client signed data, identity, quantities and wallet fields are rejected before SDK or network (0.59217ms)
+✔ malformed and oversized compatibility receipts never reach Apple (0.611062ms)
+✔ trusted JWS must bind the exact transaction, product, account, bundle and environment (10.121891ms)
+✔ only a single purchased consumable without revocation or subscription facts may credit (9.434259ms)
+✔ purchase and signing times must be integer, plausible and correctly ordered (6.499905ms)
+✔ API transport never follows redirects, changes environment or exposes Apple error details (3.429856ms)
+✔ response shape, content type and streaming size are bounded before SDK verification (8.367937ms)
+✔ timeout bounds stalled API bodies and signature verification without false success (32.903841ms)
+✔ production uses only its fixed Apple host and the same strict account verification (1.504293ms)
+✔ retry emits the same trusted identity, never a client or Apple-derived diamond amount (2.213264ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 386.410611
+
+Exit code: 0

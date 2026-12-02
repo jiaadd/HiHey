@@ -1,0 +1,84 @@
+{
+  "title": "Three-Minute Breathing Reset",
+  "created_at": "2026-12-01",
+  "media": {
+    "audio_tracks": 0,
+    "bytes": 14207420,
+    "duration_seconds": 180,
+    "height": 1280,
+    "nominal_frame_rate": 10,
+    "path": "/private/tmp/hihey-phase14-stock/three-minute-breathing-reset-720.mp4",
+    "thumbnail_path": "/private/tmp/hihey-phase14-stock/three-minute-breathing-reset-thumbnail.jpg",
+    "width": 720
+  },
+  "sha256": "e006b9004021f606daaf52c67cc344b0e4088f7f3f36a050124a6abfab21acb2",
+  "thumbnail_sha256": "0aa45d68e1a8999de521d628b6653d0f0f7ef22fb1005fb04c715583b3cc7929",
+  "thumbnail_bytes": 176325,
+  "thumbnail_seconds": 9,
+  "original_work": "Timed English prompts, 180-second sequence, layout, progress bar, countdown, expanding/contracting visual cue, and final encoded video created locally for HiHey in this task.",
+  "stock_background": {
+    "id": 3055497,
+    "title": "Quiet mountain lake",
+    "creator": "Boris Ulzibat",
+    "source": "https://www.pexels.com/photo/landscape-photography-of-mountain-lake-3055497/",
+    "scene": "Mountain lake with snowy peaks; no person.",
+    "kind": "photo",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "download_url": "https://images.pexels.com/photos/3055497/pexels-photo-3055497.jpeg?auto=compress&cs=tinysrgb&w=1200&fm=jpg",
+    "original_download_url": "https://images.pexels.com/photos/3055497/pexels-photo-3055497.jpeg",
+    "local_path": "/private/tmp/hihey-phase14-stock/photo-3055497-1200.jpg",
+    "bytes": 220023,
+    "sha256": "a1407fe1a66c0d2e7e520a3e53b3d4913e24fa5cc3370eeafae63ef4bc80ec2c",
+    "width": 1200,
+    "height": 800,
+    "visual_review": "Viewed downloaded JPEG; still life or scenery, no identifiable face; suitable for a nonportrait avatar.",
+    "credit": "Photo: Boris Ulzibat / Pexels. https://www.pexels.com/photo/landscape-photography-of-mountain-lake-3055497/ Licensed under the Pexels License: https://www.pexels.com/license/",
+    "editing": "Pexels CDN resized to 1200 px wide with JPEG compression; scene unaltered."
+  },
+  "license_proof": {
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/license/",
+    "retrieved_at": "2026-12-01",
+    "primary_source_verified": "Original Pexels photograph page identifies Boris Ulzibat, links Free to the Pexels License, and offers a downloadable image. Official license permits app use and modification.",
+    "modifications": "Resized and center-cropped background to 720x1280, dark overlay, original text, animation and progress graphics; no audio.",
+    "license_application": "This is an original timed instructional composition using a licensed background; not an unaltered stock image sold by itself. No endorsement implied."
+  },
+  "general_comfort_reference": {
+    "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+    "scope": "Checked only for comfort, gentle breathing and not forcing the breath. The original three-minute sequence and optional four/six visual rhythm are not represented as an NHS protocol or endorsement. No source text copied."
+  },
+  "timeline": [
+    {
+      "start_seconds": 0,
+      "end_seconds": 8,
+      "segment": "Safety reminder and comfortable position"
+    },
+    {
+      "start_seconds": 8,
+      "end_seconds": 20,
+      "segment": "Settle in a comfortable seat"
+    },
+    {
+      "start_seconds": 20,
+      "end_seconds": 150,
+      "segment": "13 cycles of optional gentle 4-second inhale / 6-second easy exhale; no holds; natural pace allowed throughout"
+    },
+    {
+      "start_seconds": 150,
+      "end_seconds": 168,
+      "segment": "Normal breath and reflection"
+    },
+    {
+      "start_seconds": 168,
+      "end_seconds": 180,
+      "segment": "Notice how you feel, move gently when ready"
+    }
+  ],
+  "description_path": "/private/tmp/hihey-phase14-stock/course-description.txt",
+  "description": "A silent three-minute pause with clear English prompts, an optional breathing rhythm, and an on-screen progress guide.\n\n0:00–0:20 — Find a comfortable seated position. Support your back if you like, rest your hands, soften your shoulders, and let your breathing stay natural. The first eight seconds show the safety reminder.\n\n0:20–2:30 — If comfortable, follow thirteen gentle cycles: let a breath come in for four seconds, then let it leave easily over six seconds. There are no breath holds. The circle expands for the inhale and contracts for the exhale. The count is a guide; return to your own comfortable rhythm whenever you prefer. Do not force the breath or push to fill or empty your lungs.\n\n2:30–3:00 — Let go of the count and return to normal breathing. Notice the support beneath you and how you feel. Move gently when you are ready.\n\nIf you feel dizzy or unwell, stop and return to your normal breathing. Keep the pace comfortable throughout.\n\nOriginal timed prompts, layout, progress graphics, and video editing made for HiHey. Silent video; no spoken narration or soundtrack.\n\nBackground photograph: Boris Ulzibat / Pexels, “Landscape Photography of Mountain Lake.” Source: https://www.pexels.com/photo/landscape-photography-of-mountain-lake-3055497/\nLicensed under the Pexels License: https://www.pexels.com/license/\nThe background was resized and cropped to portrait and darkened beneath original text and graphics. The photographer is credited as the image creator and does not endorse HiHey.\n",
+  "renderer_source_path": "/private/tmp/hihey-phase14-stock/render-breathing-course.swift",
+  "verification_scope": "Final encoded MP4 read successfully through all compressed samples. Nine encoded frames decoded at 0,7.9,8,20,23.9,24,149.9,150,179.9 seconds; four decoded frame images visually reviewed and six source-rendered phase images reviewed. Safety card remains until 7.9s and settles at 8s; text readable and complete at the final 179.9s frame. Duration180.000s,720x1280,10fps,no audio. No iOS/device playback, cloud publication or professional clinical/teaching review claimed.",
+  "encoded_verification_path": "/private/tmp/hihey-phase14-stock/course-encoded-verification.json",
+  "visual_review": "Pass for readable English text, eight-second safety card, optional rhythm, gentle inhale/exhale animation, progress and timestamp, source credit. No clipped or overlapping text observed in reviewed frames."
+}

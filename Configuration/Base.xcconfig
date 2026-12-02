@@ -1,0 +1,17 @@
+PRODUCT_NAME = HiHey
+// Provisional identifier. Set the registered identifier and team in Local.xcconfig.
+PRODUCT_BUNDLE_IDENTIFIER = com.hihey.yogacommunity
+SWIFT_VERSION = 5.0
+SWIFT_STRICT_CONCURRENCY = targeted
+IPHONEOS_DEPLOYMENT_TARGET = 16.0
+TARGETED_DEVICE_FAMILY = 1
+MARKETING_VERSION = 1.0
+CURRENT_PROJECT_VERSION = 1
+INFOPLIST_FILE = HiHey/Resources/Info.plist
+CODE_SIGN_ENTITLEMENTS = HiHey/Resources/HiHey.entitlements
+CODE_SIGN_STYLE = Automatic
+GENERATE_INFOPLIST_FILE = NO
+SUPABASE_URL =
+SUPABASE_PUBLISHABLE_KEY =
+// Local overrides are excluded from version control. No server secrets in iOS.
+#include? "Local.xcconfig"

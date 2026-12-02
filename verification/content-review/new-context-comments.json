@@ -1,0 +1,58 @@
+[
+  {
+    "account": "sophie",
+    "post": "ac5875ce-1461-4bea-8c11-c719137df332",
+    "body": "A mat-sized corner is enough to begin. Keeping it uncluttered makes the whole room feel calmer.",
+    "id": "772ac66e-a911-417c-bd34-c0e08764c6ca",
+    "request_id": "6e798777-6ce8-411b-96e4-d997ef34d348",
+    "author_id": "d04a72d8-346d-4e4c-aeed-44b4cfe5b6a6"
+  },
+  {
+    "account": "ava",
+    "post": "563400c5-5244-4a89-9a7d-8fb61f79b330",
+    "body": "Water first, then a few minutes sitting on the mat. A small morning routine feels easier to keep.",
+    "id": "883f9c01-e144-46cb-9a28-c85c019fa58b",
+    "request_id": "61b32c12-aafd-42e4-81cd-f14d99aebc25",
+    "author_id": "c77b0fe4-c66f-49f6-8de8-eda9da0038cf"
+  },
+  {
+    "account": "olivia",
+    "post": "9ebcaaa9-dfc4-4368-a73c-1cad4fb99800",
+    "body": "The outdoor light adds so much to this quiet moment. It is a lovely reminder to look up from the screen.",
+    "id": "63d9ae26-6d6c-4cb0-8363-d0c208cc9905",
+    "request_id": "f3f308f7-1cbb-4a66-9e14-6ab00df3697f",
+    "author_id": "ed2ca90e-819a-4082-acef-4aadce82afd2"
+  },
+  {
+    "account": "ethan",
+    "post": "4324feb2-30b1-472f-9a43-e091cd4a89ef",
+    "body": "Leaving a little time at the end for rest is the part I often forget. This makes it feel just as valuable as movement.",
+    "id": "92b12e84-ca9b-431a-83f3-e3fbb366520e",
+    "request_id": "62c67de5-edfd-44de-9a41-0e677f7792c3",
+    "author_id": "4c66164b-ce46-40b3-aaca-19836cd93050"
+  },
+  {
+    "account": "amelia",
+    "post": "06f28fea-7709-43a0-836c-7f979f0061fa",
+    "body": "Usually something instrumental at a low volume. On a quiet morning, the sounds from the window are enough.",
+    "id": "8a82c616-52a6-47ff-a679-2254859c328b",
+    "request_id": "ebebc12d-8cba-42f0-acd8-7caf372f4a7c",
+    "author_id": "a82179b9-ce88-4fc4-b369-3b7fc533b5af"
+  },
+  {
+    "account": "noah",
+    "post": "cf522fa2-544b-459d-8808-08bc3d464f60",
+    "body": "The pauses between these floor stretches are easy to miss. Watching the slower transitions is a useful reminder.",
+    "id": "ca768935-c691-4e4d-809c-27ad9664de6c",
+    "request_id": "a5f393d0-90fc-450c-b712-7820fc4c4e2e",
+    "author_id": "c5b50bfe-a022-4d20-b2ad-0f9813cf09c2"
+  },
+  {
+    "account": "maya",
+    "post": "52c92880-1b2a-4b7d-9464-297025350a9d",
+    "body": "Everyone has a slightly different stance here. A group class can still leave space for an individual pace.",
+    "id": "1a5cd855-2659-438a-add4-a0d7988abdc5",
+    "request_id": "8e177f55-5aa8-4f87-9e1c-df33bd27f86c",
+    "author_id": "e5f77e6f-2251-4a52-85a3-ad83ded8de63"
+  }
+]
